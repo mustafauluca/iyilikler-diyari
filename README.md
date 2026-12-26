@@ -1,11 +1,38 @@
-<div align="center">
+# İyilikler Diyarı — GitHub & Otomatik APK / EXE Derleme Rehberi
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Bu paket **GitHub'a doğrudan yüklenmek (upload/import)** için temizlenmiştir. İçinde `node_modules/`, büyük derleme çıktıları (`dist/`, `release/`), veritabanı/kilit dosyaları veya gizli anahtarlar yoktur.
 
-  <h1>Built with AI Studio</h2>
+## GitHub'a Yükleme ve Otomatik APK + EXE Üretimi
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+1. GitHub'da yeni (veya mevcut) deponuzu açın.
+2. Bu ZIP dosyasını bilgisayarınızda bir klasöre çıkartın ve **tüm dosya ve klasörleri** GitHub deponuza yükleyin (GitHub Desktop, `git push` veya tarayıcıdan **Add file → Upload files**).
+3. **Önemli Kontrol:** Tarayıcıdan sürükle-bırak yükleme bazen gizli `.github/` klasörünü atlayabilir. Depo sayfasında `.github/workflows/build-apps.yml` görünmüyorsa:
+   - **Add file → Create new file** tıklayın.
+   - Dosya adına `.github/workflows/build-apps.yml` yazın.
+   - Paketteki **`github-workflow/build-apps.yml`** dosyasının içeriğini yapıştırıp **Commit changes** yapın.
+4. Dosya eklendiği anda **GitHub Actions** otomatik çalışır (hiçbir ek ayar gerekmez) ve **Releases → latest** bölümünde şu dosyaları hazırlar:
+   - `iyilikler-diyari-android-5-9.apk` (Android 5.0–9.0, Kiosk + Telefon aramaları serbest)
+   - `iyilikler-diyari-android-9-13.apk` (Android 9.0–13.0, Kiosk + Telefon aramaları serbest)
+   - `iyilikler-diyari-android-13-plus.apk` (Android 13–15+, Kiosk + Telefon aramaları serbest)
+   - `IyiliklerDiyari-Setup-2.7.0.exe` (Windows Kurulumlu Tam Ekran Kiosk)
+   - `IyiliklerDiyari-Portable-2.7.0.exe` (Windows Taşınabilir Tam Ekran Kiosk)
+   - `iyilikler_diyari_release.zip` (PHP + MySQL/SQLite FTP Web Paketi)
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Yerel Geliştirme / Manuel Build
 
-</div>
+```bash
+npm install
+npm run build
+python3 scripts/sync_desktop_app.py
+```
+
+## Git ile Hızlı Gönderim (İsteğe Bağlı)
+
+```bash
+git init
+git add .
+git commit -m "Iyilikler Diyari v2.7.0"
+git branch -M main
+git remote add origin https://github.com/KULLANICI_ADINIZ/DEPO_ADINIZ.git
+git push -u origin main
+```
