@@ -1,0 +1,2 @@
+Buraya tenvinli kelimelerin seslerini yukleyebilirsiniz (kitaben.mp3, alimun.mp3 vb).
+Ses yuklenmezse sistem otomatik olarak Arapca kadin TTS ile okur.

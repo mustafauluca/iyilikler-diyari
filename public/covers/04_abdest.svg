@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0C4A6E"/>
+      <stop offset="55%" stop-color="#0F766E"/>
+      <stop offset="100%" stop-color="#CCFBF1"/>
+    </linearGradient>
+    <linearGradient id="marble" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#CBD5E1"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#sky)"/>
+  <!-- Courtyard tiled ground -->
+  <rect x="0" y="420" width="800" height="180" fill="#E2E8F0"/>
+  <!-- Octagonal Şadırvan Fountain -->
+  <g transform="translate(400,360)">
+    <!-- Dome Roof -->
+    <path d="M-190,-155 Q0,-265 190,-155 Z" fill="#1B4D3E" stroke="#D4AF37" stroke-width="6"/>
+    <rect x="-12" y="-245" width="24" height="36" fill="#D4AF37"/>
+    <circle cx="0" cy="-255" r="14" fill="#FDE047"/>
+    <!-- Pillars -->
+    <rect x="-160" y="-155" width="22" height="175" fill="url(#marble)" stroke="#94A3B8" stroke-width="2"/>
+    <rect x="138" y="-155" width="22" height="175" fill="url(#marble)" stroke="#94A3B8" stroke-width="2"/>
+    <!-- Marble Octagon Basin -->
+    <polygon points="-210,15 210,15 175,95 -175,95" fill="url(#marble)" stroke="#D4AF37" stroke-width="5"/>
+    <ellipse cx="0" cy="15" rx="190" ry="30" fill="#38BDF8" stroke="#BAE6FD" stroke-width="4"/>
+    <!-- Center Water Jet & Sparkling Droplets -->
+    <rect x="-26" y="-85" width="52" height="100" rx="10" fill="#F8FAFC" stroke="#D4AF37" stroke-width="3"/>
+    <path d="M0,-85 Q-55,-145 -85,-10" stroke="#7DD3FC" stroke-width="8" fill="none" stroke-linecap="round"/>
+    <path d="M0,-85 Q55,-145 85,-10" stroke="#7DD3FC" stroke-width="8" fill="none" stroke-linecap="round"/>
+    <path d="M0,-85 Q-25,-150 -40,10" stroke="#E0F2FE" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <path d="M0,-85 Q25,-150 40,10" stroke="#E0F2FE" stroke-width="6" fill="none" stroke-linecap="round"/>
+  </g>
+  <!-- Sparkling Water Drops -->
+  <g fill="#38BDF8">
+    <path d="M165 200 Q180 232 165 245 Q150 232 165 200 Z" stroke="#FFFFFF" stroke-width="3"/>
+    <path d="M635 200 Q650 232 635 245 Q620 232 635 200 Z" stroke="#FFFFFF" stroke-width="3"/>
+  </g>
+  <rect x="10" y="10" width="780" height="580" rx="24" fill="none" stroke="#D4AF37" stroke-width="6" opacity="0.75"/>
+</svg>

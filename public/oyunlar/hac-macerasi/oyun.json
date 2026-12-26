@@ -1,0 +1,9 @@
+{
+  "id": "hac-macerasi",
+  "title": "3D Kervan & Hicret Macerası",
+  "desc": "Develeri bağla, çölde gözcülerden saklan ve Medine kapısına ulaş.",
+  "icon": "🐪",
+  "engine": "babylonjs-lowpoly-3d",
+  "ses_klasoru": "sesler/",
+  "model_klasoru": "modeller/"
+}

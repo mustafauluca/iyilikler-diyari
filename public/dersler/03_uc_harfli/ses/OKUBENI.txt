@@ -1,0 +1,2 @@
+Buraya 3 harfli fiil ve kelime seslerini yukleyebilirsiniz.
+Ses yuklenmezse sistem otomatik olarak Arapca kadin TTS ile okur.

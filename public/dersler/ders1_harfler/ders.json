@@ -1,0 +1,541 @@
+{
+ "baslik": "Harfler",
+ "emoji": "🔤",
+ "sira": 1,
+ "renk": [
+  "#667eea",
+  "#764ba2"
+ ],
+ "kapak_yazi": "ا ب ت",
+ "kisa": "28 harfi 4 aşamada öğren: 7 → 14 → 21 → 28",
+ "metinler": {
+  "ders_adi": "elif ba harfleri"
+ },
+ "ogeler": {
+  "h01": {
+   "yazi": "ا",
+   "ad": "Elif",
+   "okunus": "Elif",
+   "ses_dosya": "ses/01.mp3",
+   "ses": "'A' sesi çıkarır",
+   "sekil": "Düz bir çizgi gibi: | (noktası yok)",
+   "benzer": "Lâm'a benzer. Elif tek çizgidir, lâmın yanında bir çizgi daha vardır.",
+   "ornek": "أرنب - Tavşan 🐰"
+  },
+  "h02": {
+   "yazi": "ب",
+   "ad": "Bâ",
+   "okunus": "Be",
+   "ses_dosya": "ses/02.mp3",
+   "ses": "'B' sesi çıkarır",
+   "sekil": "Yatay bir çizgi, altında bir kıvrım, altında 1 nokta",
+   "benzer": "Tâ ve Sâ'ya çok benzer! Nokta sayısına dikkat: Bâ'da 1 nokta.",
+   "ornek": "باب - Kapı 🚪",
+   "grup": "b"
+  },
+  "h03": {
+   "yazi": "ت",
+   "ad": "Tâ",
+   "okunus": "Te",
+   "ses_dosya": "ses/03.mp3",
+   "ses": "'T' sesi çıkarır",
+   "sekil": "Bâ gibi ama üstünde 2 nokta var",
+   "benzer": "Bâ (1 nokta) ve Sâ (3 nokta) ile karıştırma! Tâ'da 2 nokta var.",
+   "ornek": "تفاحة - Elma 🍎",
+   "grup": "b"
+  },
+  "h04": {
+   "yazi": "ث",
+   "ad": "Sâ",
+   "okunus": "Se",
+   "ses_dosya": "ses/04.mp3",
+   "ses": "İnce 'S' sesi çıkarır",
+   "sekil": "Bâ gibi ama üstünde 3 nokta var",
+   "benzer": "Bâ (1 nokta) ve Tâ (2 nokta) ile karıştırma! Sâ'da 3 nokta var.",
+   "ornek": "ثعلب - Tilki 🦊",
+   "grup": "b"
+  },
+  "h05": {
+   "yazi": "ج",
+   "ad": "Cim",
+   "okunus": "Cim",
+   "ses_dosya": "ses/05.mp3",
+   "ses": "'C' sesi çıkarır",
+   "sekil": "Bir çengel gibi, ortasında 1 nokta",
+   "benzer": "Hâ'ya benzer ama Cim'de ortada 1 nokta var.",
+   "ornek": "جمل - Deve 🐪",
+   "grup": "c"
+  },
+  "h06": {
+   "yazi": "ح",
+   "ad": "Hâ",
+   "okunus": "Ha",
+   "ses_dosya": "ses/06.mp3",
+   "ses": "Boğazdan gelen nefesli 'H' sesi",
+   "sekil": "Cim gibi çengel ama noktasız",
+   "benzer": "Cim'e benzer! Hâ'nın noktası yoktur.",
+   "ornek": "حوت - Balina 🐋",
+   "grup": "c"
+  },
+  "h07": {
+   "yazi": "خ",
+   "ad": "Hı",
+   "okunus": "Hı",
+   "ses_dosya": "ses/07.mp3",
+   "ses": "Gırtlağı titreten 'H' sesi",
+   "sekil": "Hâ gibi çengel, üstünde 1 nokta",
+   "benzer": "Hâ (noktasız) ve Cim (ortada nokta) ile karıştırma! Hı'da nokta üsttedir.",
+   "ornek": "خبز - Ekmek 🍞",
+   "grup": "c"
+  },
+  "h08": {
+   "yazi": "د",
+   "ad": "Dâl",
+   "okunus": "Dal",
+   "ses_dosya": "ses/08.mp3",
+   "ses": "'D' sesi çıkarır",
+   "sekil": "Küçük bir yay gibi: )",
+   "benzer": "Zel'e benzer! Dâl'in üzerinde nokta yoktur.",
+   "ornek": "دب - Ayı 🐻",
+   "grup": "d"
+  },
+  "h09": {
+   "yazi": "ذ",
+   "ad": "Zel",
+   "okunus": "Zel",
+   "ses_dosya": "ses/09.mp3",
+   "ses": "İnce 'Z' sesi çıkarır",
+   "sekil": "Dâl gibi yay, üstünde 1 nokta",
+   "benzer": "Dâl ile karıştırma! Zel'in üstünde 1 nokta vardır.",
+   "ornek": "ذرة - Mısır 🌽",
+   "grup": "d"
+  },
+  "h10": {
+   "yazi": "ر",
+   "ad": "Ra",
+   "okunus": "Ra",
+   "ses_dosya": "ses/10.mp3",
+   "ses": "'R' sesi çıkarır",
+   "sekil": "Kısa bir kanca gibi, noktasız",
+   "benzer": "Zey'e benzer! Ra kısa ve noktasızdır.",
+   "ornek": "روزنامة - Takvim 📅",
+   "grup": "r"
+  },
+  "h11": {
+   "yazi": "ز",
+   "ad": "Zey",
+   "okunus": "Zey",
+   "ses_dosya": "ses/11.mp3",
+   "ses": "'Z' sesi çıkarır",
+   "sekil": "Ra gibi kanca, üstünde 1 nokta",
+   "benzer": "Ra ile karıştırma! Zey'in üstünde 1 nokta vardır.",
+   "ornek": "زرافة - Zürafa 🦒",
+   "grup": "r"
+  },
+  "h12": {
+   "yazi": "س",
+   "ad": "Sin",
+   "okunus": "Sin",
+   "ses_dosya": "ses/12.mp3",
+   "ses": "'S' sesi çıkarır",
+   "sekil": "Üç küçük diş gibi yan yana",
+   "benzer": "Şın'a benzer! Sin'de nokta yoktur.",
+   "ornek": "سمكة - Balık 🐟",
+   "grup": "s"
+  },
+  "h13": {
+   "yazi": "ش",
+   "ad": "Şın",
+   "okunus": "Şın",
+   "ses_dosya": "ses/13.mp3",
+   "ses": "'Ş' sesi çıkarır",
+   "sekil": "Sin gibi dişler, üstünde 3 nokta",
+   "benzer": "Sin ile karıştırma! Şın'da üstte 3 nokta vardır.",
+   "ornek": "شمس - Güneş ☀️",
+   "grup": "s"
+  },
+  "h14": {
+   "yazi": "ص",
+   "ad": "Sad",
+   "okunus": "Sad",
+   "ses_dosya": "ses/14.mp3",
+   "ses": "Kalın 'S' sesi çıkarır",
+   "sekil": "Düz bir çizgiden sonra dişler gibi",
+   "benzer": "Dad'a benzer! Sad'da nokta yoktur.",
+   "ornek": "صباح - Sabah 🌅",
+   "grup": "sd"
+  },
+  "h15": {
+   "yazi": "ض",
+   "ad": "Dad",
+   "okunus": "Dad",
+   "ses_dosya": "ses/15.mp3",
+   "ses": "Kalın 'D/Z' sesi çıkarır",
+   "sekil": "Sad gibi, üstünde 1 nokta",
+   "benzer": "Sad ile karıştırma! Dad'ın üstünde 1 nokta vardır.",
+   "ornek": "ضوء - Işık 💡",
+   "grup": "sd"
+  },
+  "h16": {
+   "yazi": "ط",
+   "ad": "Tı",
+   "okunus": "Tı",
+   "ses_dosya": "ses/16.mp3",
+   "ses": "Kalın 'T' sesi çıkarır",
+   "sekil": "Elif gibi düz çizgi, yanında küçük kavis",
+   "benzer": "Zı ile karıştırma! Tı'nın üstünde nokta yoktur.",
+   "ornek": "طائرة - Uçak ✈️",
+   "grup": "t"
+  },
+  "h17": {
+   "yazi": "ظ",
+   "ad": "Zı",
+   "okunus": "Zı",
+   "ses_dosya": "ses/17.mp3",
+   "ses": "Kalın 'Z' sesi çıkarır",
+   "sekil": "Tı gibi, üstünde 1 nokta",
+   "benzer": "Tı ile karıştırma! Zı'nın üstünde 1 nokta vardır.",
+   "ornek": "ظرف - Zarf ✉️",
+   "grup": "t"
+  },
+  "h18": {
+   "yazi": "ع",
+   "ad": "Ayn",
+   "okunus": "Ayn",
+   "ses_dosya": "ses/18.mp3",
+   "ses": "Boğazdan gelen özel ses",
+   "sekil": "3 rakamına benzeyen küçük bir kavis",
+   "benzer": "Gayn'a benzer! Ayn'ın noktası yoktur.",
+   "ornek": "عين - Göz 👁️",
+   "grup": "a"
+  },
+  "h19": {
+   "yazi": "غ",
+   "ad": "Gayn",
+   "okunus": "Gayn",
+   "ses_dosya": "ses/19.mp3",
+   "ses": "Gırtlağı titreten 'Ğ' benzeri ses",
+   "sekil": "Ayn gibi kavis, üstünde 1 nokta",
+   "benzer": "Ayn ile karıştırma! Gayn'ın üstünde 1 nokta vardır.",
+   "ornek": "غزال - Ceylan 🦌",
+   "grup": "a"
+  },
+  "h20": {
+   "yazi": "ف",
+   "ad": "Fa",
+   "okunus": "Fa",
+   "ses_dosya": "ses/20.mp3",
+   "ses": "'F' sesi çıkarır",
+   "sekil": "Bir daire içinde 1 nokta",
+   "benzer": "Kaf'a benzer! Fa'da 1 nokta vardır.",
+   "ornek": "فيل - Fil 🐘",
+   "grup": "f"
+  },
+  "h21": {
+   "yazi": "ق",
+   "ad": "Kaf",
+   "okunus": "Kaf",
+   "ses_dosya": "ses/21.mp3",
+   "ses": "Kalın 'K' sesi çıkarır",
+   "sekil": "Fa gibi daire, içinde 2 nokta",
+   "benzer": "Fa (1 nokta) ile karıştırma! Kaf'ta 2 nokta vardır.",
+   "ornek": "قمر - Ay 🌙",
+   "grup": "f"
+  },
+  "h22": {
+   "yazi": "ك",
+   "ad": "Kef",
+   "okunus": "Kef",
+   "ses_dosya": "ses/22.mp3",
+   "ses": "'K' sesi çıkarır",
+   "sekil": "Çengel gibi, içinde küçük çizgi",
+   "benzer": "Kaf'a benzer! Kef'in içi boştur, noktasızdır.",
+   "ornek": "كتاب - Kitap 📖"
+  },
+  "h23": {
+   "yazi": "ل",
+   "ad": "Lâm",
+   "okunus": "Lam",
+   "ses_dosya": "ses/23.mp3",
+   "ses": "'L' sesi çıkarır",
+   "sekil": "Bir çizgi ve altta kıvrım",
+   "benzer": "Elif ile karıştırma! Lâmın altında kıvrım vardır.",
+   "ornek": "ليمون - Limon 🍋"
+  },
+  "h24": {
+   "yazi": "م",
+   "ad": "Mim",
+   "okunus": "Mim",
+   "ses_dosya": "ses/24.mp3",
+   "ses": "'M' sesi çıkarır",
+   "sekil": "Bir daire ile yanında küçük kavis",
+   "benzer": "Benzersizdir, daireye dikkat et!",
+   "ornek": "موز - Muz 🍌"
+  },
+  "h25": {
+   "yazi": "ن",
+   "ad": "Nun",
+   "okunus": "Nun",
+   "ses_dosya": "ses/25.mp3",
+   "ses": "'N' sesi çıkarır",
+   "sekil": "Küçük bir kutu, üstünde 1 nokta",
+   "benzer": "Bâ'ya benzer ama Nun bir kutucuktur.",
+   "ornek": "نجمة - Yıldız ⭐",
+   "grup": "b"
+  },
+  "h26": {
+   "yazi": "و",
+   "ad": "Vav",
+   "okunus": "Vav",
+   "ses_dosya": "ses/26.mp3",
+   "ses": "'V' sesi çıkarır",
+   "sekil": "Küçük bir damla gibi",
+   "benzer": "Râ'ya benzer ama Vav daha uzundur.",
+   "ornek": "وردة - Gül 🌹"
+  },
+  "h27": {
+   "yazi": "ه",
+   "ad": "He",
+   "okunus": "He",
+   "ses_dosya": "ses/27.mp3",
+   "ses": "Yumuşak 'H' sesi çıkarır",
+   "sekil": "Bir küçük çatı gibi",
+   "benzer": "Cim'e benzer ama He'de nokta yoktur.",
+   "ornek": "هدهد - Kuş 🐦"
+  },
+  "h28": {
+   "yazi": "ي",
+   "ad": "Ye",
+   "okunus": "Ye",
+   "ses_dosya": "ses/28.mp3",
+   "ses": "'Y' sesi çıkarır",
+   "sekil": "Nun gibi kutu, altında 2 nokta",
+   "benzer": "Bâ ile karıştırma! Ye'nin noktaları alttadır.",
+   "ornek": "يد - El ✋",
+   "grup": "b"
+  }
+ },
+ "asamalar": [
+  {
+   "id": "a1",
+   "ad": "Aşama 1",
+   "alt_ad": "ilk 7 harf",
+   "emoji": "🌱",
+   "aciklama": "Bu aşamada şu yeni harfleri öğreniyoruz: Elif, Bâ, Tâ, Sâ, Cim, Hâ, Hı.",
+   "test_sayisi": 3,
+   "soru_sayisi": 15,
+   "tip": "dinle_yazi",
+   "yazim": "tek",
+   "celdirici": "harf",
+   "havuz": [
+    "h01",
+    "h02",
+    "h03",
+    "h04",
+    "h05",
+    "h06",
+    "h07"
+   ],
+   "yeni": [
+    "h01",
+    "h02",
+    "h03",
+    "h04",
+    "h05",
+    "h06",
+    "h07"
+   ],
+   "tanitim": [
+    "h01",
+    "h02",
+    "h03",
+    "h04",
+    "h05",
+    "h06",
+    "h07"
+   ]
+  },
+  {
+   "id": "a2",
+   "ad": "Aşama 2",
+   "alt_ad": "ilk 14 harf",
+   "emoji": "🌿",
+   "aciklama": "Bu aşamada şu yeni harfleri öğreniyoruz: Dâl, Zel, Ra, Zey, Sin, Şın, Sad.",
+   "test_sayisi": 3,
+   "soru_sayisi": 15,
+   "tip": "dinle_yazi",
+   "yazim": "tek",
+   "celdirici": "harf",
+   "havuz": [
+    "h01",
+    "h02",
+    "h03",
+    "h04",
+    "h05",
+    "h06",
+    "h07",
+    "h08",
+    "h09",
+    "h10",
+    "h11",
+    "h12",
+    "h13",
+    "h14"
+   ],
+   "yeni": [
+    "h08",
+    "h09",
+    "h10",
+    "h11",
+    "h12",
+    "h13",
+    "h14"
+   ],
+   "tanitim": [
+    "h08",
+    "h09",
+    "h10",
+    "h11",
+    "h12",
+    "h13",
+    "h14"
+   ]
+  },
+  {
+   "id": "a3",
+   "ad": "Aşama 3",
+   "alt_ad": "ilk 21 harf",
+   "emoji": "🌳",
+   "aciklama": "Bu aşamada şu yeni harfleri öğreniyoruz: Dad, Tı, Zı, Ayn, Gayn, Fa, Kaf.",
+   "test_sayisi": 3,
+   "soru_sayisi": 15,
+   "tip": "dinle_yazi",
+   "yazim": "tek",
+   "celdirici": "harf",
+   "havuz": [
+    "h01",
+    "h02",
+    "h03",
+    "h04",
+    "h05",
+    "h06",
+    "h07",
+    "h08",
+    "h09",
+    "h10",
+    "h11",
+    "h12",
+    "h13",
+    "h14",
+    "h15",
+    "h16",
+    "h17",
+    "h18",
+    "h19",
+    "h20",
+    "h21"
+   ],
+   "yeni": [
+    "h15",
+    "h16",
+    "h17",
+    "h18",
+    "h19",
+    "h20",
+    "h21"
+   ],
+   "tanitim": [
+    "h15",
+    "h16",
+    "h17",
+    "h18",
+    "h19",
+    "h20",
+    "h21"
+   ]
+  },
+  {
+   "id": "a4",
+   "ad": "Aşama 4",
+   "alt_ad": "tüm harfler (28)",
+   "emoji": "🏆",
+   "aciklama": "Bu aşamada tüm harfleri tekrar ediyoruz: Kef, Lâm, Mim, Nun, Vav, He, Ye.",
+   "test_sayisi": 3,
+   "soru_sayisi": 15,
+   "tip": "dinle_yazi",
+   "yazim": "tek",
+   "celdirici": "harf",
+   "havuz": [
+    "h01",
+    "h02",
+    "h03",
+    "h04",
+    "h05",
+    "h06",
+    "h07",
+    "h08",
+    "h09",
+    "h10",
+    "h11",
+    "h12",
+    "h13",
+    "h14",
+    "h15",
+    "h16",
+    "h17",
+    "h18",
+    "h19",
+    "h20",
+    "h21",
+    "h22",
+    "h23",
+    "h24",
+    "h25",
+    "h26",
+    "h27",
+    "h28"
+   ],
+   "yeni": [
+    "h22",
+    "h23",
+    "h24",
+    "h25",
+    "h26",
+    "h27",
+    "h28"
+   ],
+   "tanitim": [
+    "h22",
+    "h23",
+    "h24",
+    "h25",
+    "h26",
+    "h27",
+    "h28"
+   ]
+  }
+ ],
+ "kapak": "cover.svg",
+ "efektler": {
+  "dogru": [
+   "efekt/dogru_kanun.mp3",
+   "efekt/dogru_ud.mp3",
+   "efekt/dogru_ney.mp3"
+  ],
+  "yanlis": [
+   "efekt/yanlis_ney.mp3"
+  ],
+  "secim": [
+   "efekt/tik.mp3"
+  ],
+  "gecis": [
+   "efekt/gecis.mp3"
+  ],
+  "asama": [
+   "efekt/asama_ilahi.mp3"
+  ],
+  "ders": [
+   "efekt/ders_bitti.mp3"
+  ]
+ }
+}

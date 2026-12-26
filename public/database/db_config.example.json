@@ -1,0 +1,12 @@
+{
+  "driver": "sqlite",
+  "db_filename": "iyilikler_diyari.sqlite",
+  "mysql": {
+    "host": "127.0.0.1",
+    "port": 3306,
+    "database": "iyilikler_diyari_db",
+    "username": "DB_KULLANICI_ADI",
+    "password": "DB_SIFRESI",
+    "charset": "utf8mb4"
+  }
+}

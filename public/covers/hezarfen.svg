@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="dawn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E3A8A"/>
+      <stop offset="48%" stop-color="#3B82F6"/>
+      <stop offset="82%" stop-color="#FDE68A"/>
+      <stop offset="100%" stop-color="#FDBA74"/>
+    </linearGradient>
+    <linearGradient id="bosphorus" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#dawn)"/>
+  <!-- Bosphorus Sea -->
+  <rect x="0" y="425" width="800" height="175" fill="url(#bosphorus)"/>
+  <path d="M40 465 Q120 455 200 465 T360 465 T520 465 T700 465" stroke="#BAE6FD" stroke-width="4" fill="none" opacity="0.5"/>
+  <!-- Distant Istanbul Silhouette -->
+  <path d="M0 425 L0 390 L60 390 Q95 340 130 390 L250 390 L265 335 L278 390 L460 390 Q505 330 550 390 L640 390 L660 325 L678 390 L800 390 L800 425 Z" fill="#1E293B" opacity="0.82"/>
+  <!-- Galata Tower on left -->
+  <rect x="112" y="210" width="84" height="225" fill="#78716C" stroke="#D6D3D1" stroke-width="3"/>
+  <rect x="104" y="205" width="100" height="22" rx="4" fill="#57534E"/>
+  <polygon points="104,205 154,105 204,205" fill="#334155" stroke="#D4AF37" stroke-width="3"/>
+  <circle cx="154" cy="98" r="6" fill="#FACC15"/>
+  <rect x="142" y="255" width="24" height="36" rx="12" fill="#FEF08A"/>
+  <!-- Clouds & Wind Swirls -->
+  <g fill="#FFFFFF" opacity="0.88">
+    <ellipse cx="520" cy="120" rx="75" ry="28"/>
+    <ellipse cx="565" cy="108" rx="48" ry="26"/>
+    <ellipse cx="320" cy="145" rx="60" ry="22"/>
+  </g>
+  <path d="M240 270 Q340 230 430 250" stroke="#E0F2FE" stroke-width="5" fill="none" stroke-dasharray="18 10" stroke-linecap="round"/>
+  <!-- Hezarfen Gliding with Giant Wing Span -->
+  <g transform="translate(475,230) rotate(-10)">
+    <!-- Wooden/Feather Left & Right Wings -->
+    <path d="M0,0 Q-115,-55 -165,12 Q-95,36 -10,18 Z" fill="#FEF3C7" stroke="#92400E" stroke-width="5"/>
+    <path d="M0,0 Q115,-55 165,12 Q95,36 10,18 Z" fill="#FDE68A" stroke="#92400E" stroke-width="5"/>
+    <!-- Feather lines -->
+    <line x1="-40" y1="-8" x2="-125" y2="12" stroke="#D97706" stroke-width="3"/>
+    <line x1="-25" y1="2" x2="-85" y2="20" stroke="#D97706" stroke-width="3"/>
+    <line x1="40" y1="-8" x2="125" y2="12" stroke="#D97706" stroke-width="3"/>
+    <line x1="25" y1="2" x2="85" y2="20" stroke="#D97706" stroke-width="3"/>
+    <!-- Pilot Cape & Turban -->
+    <path d="M-14,6 L14,6 L24,52 L-24,52 Z" fill="#1B4D3E" stroke="#D4AF37" stroke-width="3"/>
+    <circle cx="0" cy="-12" r="17" fill="#FDBA74"/>
+    <ellipse cx="0" cy="-22" rx="20" ry="11" fill="#F8FAFC" stroke="#D4AF37" stroke-width="2"/>
+  </g>
+  <!-- Rose petals floating -->
+  <g fill="#FB7185">
+    <ellipse cx="340" cy="210" rx="8" ry="5" transform="rotate(25 340 210)"/>
+    <ellipse cx="640" cy="180" rx="9" ry="5" transform="rotate(-20 640 180)"/>
+    <ellipse cx="590" cy="310" rx="8" ry="5" transform="rotate(40 590 310)"/>
+  </g>
+  <rect x="10" y="10" width="780" height="580" rx="24" fill="none" stroke="#D4AF37" stroke-width="6" opacity="0.7"/>
+</svg>

@@ -1,0 +1,9 @@
+{
+  "id": "sahi-topu",
+  "title": "Şahi Topu: İstanbul’un Fethi",
+  "desc": "Açı ve barut gücünü ayarlayarak sur barikatlarını aş.",
+  "icon": "💣",
+  "engine": "canvas-2d",
+  "ses_klasoru": "sesler/",
+  "model_klasoru": "modeller/"
+}

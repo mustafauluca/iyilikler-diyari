@@ -1,0 +1,9 @@
+{
+  "id": "ebabil",
+  "title": "Ebabil: Kabe Muhafızları",
+  "desc": "Ebabil kuşuyla Kabe yolunu siccil taşlarıyla savun.",
+  "icon": "🕊️",
+  "engine": "canvas-2d",
+  "ses_klasoru": "sesler/",
+  "model_klasoru": "modeller/"
+}

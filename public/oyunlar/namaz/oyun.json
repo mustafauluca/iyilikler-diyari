@@ -1,0 +1,9 @@
+{
+  "id": "namaz",
+  "title": "3D Şadırvan & 5 Vakit Namaz",
+  "desc": "Sabah, Öğle, İkindi, Akşam ve Yatsı namazlarını 3D avluda sırayla öğren.",
+  "icon": "🕌",
+  "engine": "babylonjs-lowpoly-3d",
+  "ses_klasoru": "sesler/",
+  "model_klasoru": "modeller/"
+}

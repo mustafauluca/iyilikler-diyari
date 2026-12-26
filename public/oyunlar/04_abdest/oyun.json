@@ -1,0 +1,9 @@
+{
+  "id": "04_abdest",
+  "title": "3D Şadırvan Abdest Macerası",
+  "desc": "Sekizgen şadırvanda 9 adımlı abdest temizliğini 3D olarak uygula.",
+  "icon": "💧",
+  "engine": "babylonjs-lowpoly-3d",
+  "ses_klasoru": "sesler/",
+  "model_klasoru": "modeller/"
+}

@@ -1,0 +1,1277 @@
+{
+ "baslik": "Üç Harfli",
+ "emoji": "📚",
+ "sira": 3,
+ "renk": [
+  "#43e97b",
+  "#38b6c4"
+ ],
+ "kapak_yazi": "كَتَبَ",
+ "kisa": "Heceleme, ayrık ve bitişik üç harfli kelimeler",
+ "metinler": {
+  "ders_adi": "üç harfli kelimeler"
+ },
+ "ogeler": {
+  "hc01": {
+   "yazi": "لَنُتَ",
+   "parcalar": [
+    "لَ",
+    "نُ",
+    "تَ"
+   ],
+   "okunus": "le nu te",
+   "ad": "le-nu-te",
+   "ses": "3 heceyi birlikte oku: le-nu-te",
+   "celdirici": [
+    {
+     "parcalar": [
+      "لَ",
+      "نُ",
+      "تِ"
+     ],
+     "yazi": "لَنُتِ",
+     "okunus": "le nu ti"
+    },
+    {
+     "parcalar": [
+      "لَ",
+      "نَ",
+      "تَ"
+     ],
+     "yazi": "لَنَتَ",
+     "okunus": "le ne te"
+    }
+   ]
+  },
+  "hc02": {
+   "yazi": "ثُوَجَ",
+   "parcalar": [
+    "ثُ",
+    "وَ",
+    "جَ"
+   ],
+   "okunus": "su ve ce",
+   "ad": "su-ve-ce",
+   "ses": "3 heceyi birlikte oku: su-ve-ce",
+   "celdirici": [
+    {
+     "parcalar": [
+      "ثُ",
+      "وَ",
+      "تَ"
+     ],
+     "yazi": "ثُوَتَ",
+     "okunus": "su ve te"
+    },
+    {
+     "parcalar": [
+      "ثُ",
+      "وَ",
+      "جِ"
+     ],
+     "yazi": "ثُوَجِ",
+     "okunus": "su ve ci"
+    }
+   ]
+  },
+  "hc03": {
+   "yazi": "شَدِوَ",
+   "parcalar": [
+    "شَ",
+    "دِ",
+    "وَ"
+   ],
+   "okunus": "şe di ve",
+   "ad": "şe-di-ve",
+   "ses": "3 heceyi birlikte oku: şe-di-ve",
+   "celdirici": [
+    {
+     "parcalar": [
+      "شَ",
+      "دِ",
+      "وُ"
+     ],
+     "yazi": "شَدِوُ",
+     "okunus": "şe di vu"
+    },
+    {
+     "parcalar": [
+      "شَ",
+      "دِ",
+      "رَ"
+     ],
+     "yazi": "شَدِرَ",
+     "okunus": "şe di re"
+    }
+   ]
+  },
+  "hc04": {
+   "yazi": "ثُتُسِ",
+   "parcalar": [
+    "ثُ",
+    "تُ",
+    "سِ"
+   ],
+   "okunus": "su tu si",
+   "ad": "su-tu-si",
+   "ses": "3 heceyi birlikte oku: su-tu-si",
+   "celdirici": [
+    {
+     "parcalar": [
+      "ثُ",
+      "تُ",
+      "سُ"
+     ],
+     "yazi": "ثُتُسُ",
+     "okunus": "su tu su"
+    },
+    {
+     "parcalar": [
+      "ثُ",
+      "تِ",
+      "سِ"
+     ],
+     "yazi": "ثُتِسِ",
+     "okunus": "su ti si"
+    }
+   ]
+  },
+  "hc05": {
+   "yazi": "كُيِهِ",
+   "parcalar": [
+    "كُ",
+    "يِ",
+    "هِ"
+   ],
+   "okunus": "ku yi hi",
+   "ad": "ku-yi-hi",
+   "ses": "3 heceyi birlikte oku: ku-yi-hi",
+   "celdirici": [
+    {
+     "parcalar": [
+      "كُ",
+      "يِ",
+      "جِ"
+     ],
+     "yazi": "كُيِجِ",
+     "okunus": "ku yi ci"
+    },
+    {
+     "parcalar": [
+      "كُ",
+      "يِ",
+      "هُ"
+     ],
+     "yazi": "كُيِهُ",
+     "okunus": "ku yi hu"
+    }
+   ]
+  },
+  "hc06": {
+   "yazi": "دِوَثُ",
+   "parcalar": [
+    "دِ",
+    "وَ",
+    "ثُ"
+   ],
+   "okunus": "di ve su",
+   "ad": "di-ve-su",
+   "ses": "3 heceyi birlikte oku: di-ve-su",
+   "celdirici": [
+    {
+     "parcalar": [
+      "دِ",
+      "وَ",
+      "لُ"
+     ],
+     "yazi": "دِوَلُ",
+     "okunus": "di ve lu"
+    },
+    {
+     "parcalar": [
+      "دِ",
+      "يَ",
+      "ثُ"
+     ],
+     "yazi": "دِيَثُ",
+     "okunus": "di ye su"
+    }
+   ]
+  },
+  "hc07": {
+   "yazi": "هَثِيُ",
+   "parcalar": [
+    "هَ",
+    "ثِ",
+    "يُ"
+   ],
+   "okunus": "he si yu",
+   "ad": "he-si-yu",
+   "ses": "3 heceyi birlikte oku: he-si-yu",
+   "celdirici": [
+    {
+     "parcalar": [
+      "هَ",
+      "ثِ",
+      "يِ"
+     ],
+     "yazi": "هَثِيِ",
+     "okunus": "he si yi"
+    },
+    {
+     "parcalar": [
+      "هَ",
+      "مِ",
+      "يُ"
+     ],
+     "yazi": "هَمِيُ",
+     "okunus": "he mi yu"
+    }
+   ]
+  },
+  "hc08": {
+   "yazi": "بِمَجِ",
+   "parcalar": [
+    "بِ",
+    "مَ",
+    "جِ"
+   ],
+   "okunus": "bi me ci",
+   "ad": "bi-me-ci",
+   "ses": "3 heceyi birlikte oku: bi-me-ci",
+   "celdirici": [
+    {
+     "parcalar": [
+      "بُ",
+      "مَ",
+      "جِ"
+     ],
+     "yazi": "بُمَجِ",
+     "okunus": "bu me ci"
+    },
+    {
+     "parcalar": [
+      "نِ",
+      "مَ",
+      "جِ"
+     ],
+     "yazi": "نِمَجِ",
+     "okunus": "ni me ci"
+    }
+   ]
+  },
+  "hc09": {
+   "yazi": "نِثَهِ",
+   "parcalar": [
+    "نِ",
+    "ثَ",
+    "هِ"
+   ],
+   "okunus": "ni se hi",
+   "ad": "ni-se-hi",
+   "ses": "3 heceyi birlikte oku: ni-se-hi",
+   "celdirici": [
+    {
+     "parcalar": [
+      "نِ",
+      "ثَ",
+      "هَ"
+     ],
+     "yazi": "نِثَهَ",
+     "okunus": "ni se he"
+    },
+    {
+     "parcalar": [
+      "نِ",
+      "فَ",
+      "هِ"
+     ],
+     "yazi": "نِفَهِ",
+     "okunus": "ni fe hi"
+    }
+   ]
+  },
+  "hc10": {
+   "yazi": "وِنَدَ",
+   "parcalar": [
+    "وِ",
+    "نَ",
+    "دَ"
+   ],
+   "okunus": "vi ne de",
+   "ad": "vi-ne-de",
+   "ses": "3 heceyi birlikte oku: vi-ne-de",
+   "celdirici": [
+    {
+     "parcalar": [
+      "وَ",
+      "نَ",
+      "دَ"
+     ],
+     "yazi": "وَنَدَ",
+     "okunus": "ve ne de"
+    },
+    {
+     "parcalar": [
+      "وِ",
+      "نِ",
+      "دَ"
+     ],
+     "yazi": "وِنِدَ",
+     "okunus": "vi ni de"
+    }
+   ]
+  },
+  "hc11": {
+   "yazi": "وُمُلَ",
+   "parcalar": [
+    "وُ",
+    "مُ",
+    "لَ"
+   ],
+   "okunus": "vu mu le",
+   "ad": "vu-mu-le",
+   "ses": "3 heceyi birlikte oku: vu-mu-le",
+   "celdirici": [
+    {
+     "parcalar": [
+      "وُ",
+      "مُ",
+      "تَ"
+     ],
+     "yazi": "وُمُتَ",
+     "okunus": "vu mu te"
+    },
+    {
+     "parcalar": [
+      "وُ",
+      "نُ",
+      "لَ"
+     ],
+     "yazi": "وُنُلَ",
+     "okunus": "vu nu le"
+    }
+   ]
+  },
+  "hc12": {
+   "yazi": "رَلُتَ",
+   "parcalar": [
+    "رَ",
+    "لُ",
+    "تَ"
+   ],
+   "okunus": "re lu te",
+   "ad": "re-lu-te",
+   "ses": "3 heceyi birlikte oku: re-lu-te",
+   "celdirici": [
+    {
+     "parcalar": [
+      "رِ",
+      "لُ",
+      "تَ"
+     ],
+     "yazi": "رِلُتَ",
+     "okunus": "ri lu te"
+    },
+    {
+     "parcalar": [
+      "رَ",
+      "ثُ",
+      "تَ"
+     ],
+     "yazi": "رَثُتَ",
+     "okunus": "re su te"
+    }
+   ]
+  },
+  "hc13": {
+   "yazi": "سُنَفِ",
+   "parcalar": [
+    "سُ",
+    "نَ",
+    "فِ"
+   ],
+   "okunus": "su ne fi",
+   "ad": "su-ne-fi",
+   "ses": "3 heceyi birlikte oku: su-ne-fi",
+   "celdirici": [
+    {
+     "parcalar": [
+      "سُ",
+      "نَ",
+      "فَ"
+     ],
+     "yazi": "سُنَفَ",
+     "okunus": "su ne fe"
+    },
+    {
+     "parcalar": [
+      "هُ",
+      "نَ",
+      "فِ"
+     ],
+     "yazi": "هُنَفِ",
+     "okunus": "hu ne fi"
+    }
+   ]
+  },
+  "hc14": {
+   "yazi": "يِكَدَ",
+   "parcalar": [
+    "يِ",
+    "كَ",
+    "دَ"
+   ],
+   "okunus": "yi ke de",
+   "ad": "yi-ke-de",
+   "ses": "3 heceyi birlikte oku: yi-ke-de",
+   "celdirici": [
+    {
+     "parcalar": [
+      "يِ",
+      "كَ",
+      "دُ"
+     ],
+     "yazi": "يِكَدُ",
+     "okunus": "yi ke du"
+    },
+    {
+     "parcalar": [
+      "يِ",
+      "رَ",
+      "دَ"
+     ],
+     "yazi": "يِرَدَ",
+     "okunus": "yi re de"
+    }
+   ]
+  },
+  "hc15": {
+   "yazi": "كُثُفُ",
+   "parcalar": [
+    "كُ",
+    "ثُ",
+    "فُ"
+   ],
+   "okunus": "ku su fu",
+   "ad": "ku-su-fu",
+   "ses": "3 heceyi birlikte oku: ku-su-fu",
+   "celdirici": [
+    {
+     "parcalar": [
+      "كُ",
+      "مُ",
+      "فُ"
+     ],
+     "yazi": "كُمُفُ",
+     "okunus": "ku mu fu"
+    },
+    {
+     "parcalar": [
+      "كِ",
+      "ثُ",
+      "فُ"
+     ],
+     "yazi": "كِثُفُ",
+     "okunus": "ki su fu"
+    }
+   ]
+  },
+  "hc16": {
+   "yazi": "شُسَنُ",
+   "parcalar": [
+    "شُ",
+    "سَ",
+    "نُ"
+   ],
+   "okunus": "şu se nu",
+   "ad": "şu-se-nu",
+   "ses": "3 heceyi birlikte oku: şu-se-nu",
+   "celdirici": [
+    {
+     "parcalar": [
+      "شِ",
+      "سَ",
+      "نُ"
+     ],
+     "yazi": "شِسَنُ",
+     "okunus": "şi se nu"
+    },
+    {
+     "parcalar": [
+      "شُ",
+      "بَ",
+      "نُ"
+     ],
+     "yazi": "شُبَنُ",
+     "okunus": "şu be nu"
+    }
+   ]
+  },
+  "hc17": {
+   "yazi": "مِثَجَ",
+   "parcalar": [
+    "مِ",
+    "ثَ",
+    "جَ"
+   ],
+   "okunus": "mi se ce",
+   "ad": "mi-se-ce",
+   "ses": "3 heceyi birlikte oku: mi-se-ce",
+   "celdirici": [
+    {
+     "parcalar": [
+      "مِ",
+      "ثِ",
+      "جَ"
+     ],
+     "yazi": "مِثِجَ",
+     "okunus": "mi si ce"
+    },
+    {
+     "parcalar": [
+      "مِ",
+      "بَ",
+      "جَ"
+     ],
+     "yazi": "مِبَجَ",
+     "okunus": "mi be ce"
+    }
+   ]
+  },
+  "hc18": {
+   "yazi": "يُمُثُ",
+   "parcalar": [
+    "يُ",
+    "مُ",
+    "ثُ"
+   ],
+   "okunus": "yu mu su",
+   "ad": "yu-mu-su",
+   "ses": "3 heceyi birlikte oku: yu-mu-su",
+   "celdirici": [
+    {
+     "parcalar": [
+      "سُ",
+      "مُ",
+      "ثُ"
+     ],
+     "yazi": "سُمُثُ",
+     "okunus": "su mu su"
+    },
+    {
+     "parcalar": [
+      "يُ",
+      "وُ",
+      "ثُ"
+     ],
+     "yazi": "يُوُثُ",
+     "okunus": "yu vu su"
+    }
+   ]
+  },
+  "hc19": {
+   "yazi": "ثُرَدَ",
+   "parcalar": [
+    "ثُ",
+    "رَ",
+    "دَ"
+   ],
+   "okunus": "su re de",
+   "ad": "su-re-de",
+   "ses": "3 heceyi birlikte oku: su-re-de",
+   "celdirici": [
+    {
+     "parcalar": [
+      "ثِ",
+      "رَ",
+      "دَ"
+     ],
+     "yazi": "ثِرَدَ",
+     "okunus": "si re de"
+    },
+    {
+     "parcalar": [
+      "ثُ",
+      "رَ",
+      "دُ"
+     ],
+     "yazi": "ثُرَدُ",
+     "okunus": "su re du"
+    }
+   ]
+  },
+  "hc20": {
+   "yazi": "مَدَبُ",
+   "parcalar": [
+    "مَ",
+    "دَ",
+    "بُ"
+   ],
+   "okunus": "me de bu",
+   "ad": "me-de-bu",
+   "ses": "3 heceyi birlikte oku: me-de-bu",
+   "celdirici": [
+    {
+     "parcalar": [
+      "مَ",
+      "دَ",
+      "بَ"
+     ],
+     "yazi": "مَدَبَ",
+     "okunus": "me de be"
+    },
+    {
+     "parcalar": [
+      "مَ",
+      "سَ",
+      "بُ"
+     ],
+     "yazi": "مَسَبُ",
+     "okunus": "me se bu"
+    }
+   ]
+  },
+  "hc21": {
+   "yazi": "سَفَكُ",
+   "parcalar": [
+    "سَ",
+    "فَ",
+    "كُ"
+   ],
+   "okunus": "se fe ku",
+   "ad": "se-fe-ku",
+   "ses": "3 heceyi birlikte oku: se-fe-ku",
+   "celdirici": [
+    {
+     "parcalar": [
+      "لَ",
+      "فَ",
+      "كُ"
+     ],
+     "yazi": "لَفَكُ",
+     "okunus": "le fe ku"
+    },
+    {
+     "parcalar": [
+      "سَ",
+      "فِ",
+      "كُ"
+     ],
+     "yazi": "سَفِكُ",
+     "okunus": "se fi ku"
+    }
+   ]
+  },
+  "hc22": {
+   "yazi": "تُمِوُ",
+   "parcalar": [
+    "تُ",
+    "مِ",
+    "وُ"
+   ],
+   "okunus": "tu mi vu",
+   "ad": "tu-mi-vu",
+   "ses": "3 heceyi birlikte oku: tu-mi-vu",
+   "celdirici": [
+    {
+     "parcalar": [
+      "تَ",
+      "مِ",
+      "وُ"
+     ],
+     "yazi": "تَمِوُ",
+     "okunus": "te mi vu"
+    },
+    {
+     "parcalar": [
+      "تُ",
+      "بِ",
+      "وُ"
+     ],
+     "yazi": "تُبِوُ",
+     "okunus": "tu bi vu"
+    }
+   ]
+  },
+  "hc23": {
+   "yazi": "سِتَهُ",
+   "parcalar": [
+    "سِ",
+    "تَ",
+    "هُ"
+   ],
+   "okunus": "si te hu",
+   "ad": "si-te-hu",
+   "ses": "3 heceyi birlikte oku: si-te-hu",
+   "celdirici": [
+    {
+     "parcalar": [
+      "سِ",
+      "تِ",
+      "هُ"
+     ],
+     "yazi": "سِتِهُ",
+     "okunus": "si ti hu"
+    },
+    {
+     "parcalar": [
+      "سِ",
+      "تَ",
+      "هِ"
+     ],
+     "yazi": "سِتَهِ",
+     "okunus": "si te hi"
+    }
+   ]
+  },
+  "hc24": {
+   "yazi": "شُفُسِ",
+   "parcalar": [
+    "شُ",
+    "فُ",
+    "سِ"
+   ],
+   "okunus": "şu fu si",
+   "ad": "şu-fu-si",
+   "ses": "3 heceyi birlikte oku: şu-fu-si",
+   "celdirici": [
+    {
+     "parcalar": [
+      "شِ",
+      "فُ",
+      "سِ"
+     ],
+     "yazi": "شِفُسِ",
+     "okunus": "şi fu si"
+    },
+    {
+     "parcalar": [
+      "شُ",
+      "فَ",
+      "سِ"
+     ],
+     "yazi": "شُفَسِ",
+     "okunus": "şu fe si"
+    }
+   ]
+  },
+  "kl01": {
+   "yazi": "كَتَبَ",
+   "parcalar": [
+    "كَ",
+    "تَ",
+    "بَ"
+   ],
+   "okunus": "ke te be",
+   "ad": "كَتَبَ",
+   "ses": "Okunuşu: ketebe",
+   "anlam": "yazdı",
+   "sekil": "Harfleri sırayla oku: Kef - Tâ - Bâ",
+   "celdirici": [
+    {
+     "okunus": "ke ti be"
+    },
+    {
+     "okunus": "ku te be"
+    }
+   ]
+  },
+  "kl02": {
+   "yazi": "ذَهَبَ",
+   "parcalar": [
+    "ذَ",
+    "هَ",
+    "بَ"
+   ],
+   "okunus": "ze he be",
+   "ad": "ذَهَبَ",
+   "ses": "Okunuşu: zehebe",
+   "anlam": "gitti",
+   "sekil": "Harfleri sırayla oku: Zel - He - Bâ",
+   "celdirici": [
+    {
+     "okunus": "zi he be"
+    },
+    {
+     "okunus": "ze he bu"
+    }
+   ]
+  },
+  "kl03": {
+   "yazi": "فَتَحَ",
+   "parcalar": [
+    "فَ",
+    "تَ",
+    "حَ"
+   ],
+   "okunus": "fe te he",
+   "ad": "فَتَحَ",
+   "ses": "Okunuşu: fetehe",
+   "anlam": "açtı",
+   "sekil": "Harfleri sırayla oku: Fa - Tâ - Hâ",
+   "celdirici": [
+    {
+     "okunus": "fu te he"
+    },
+    {
+     "okunus": "fi te he"
+    }
+   ]
+  },
+  "kl04": {
+   "yazi": "جَلَسَ",
+   "parcalar": [
+    "جَ",
+    "لَ",
+    "سَ"
+   ],
+   "okunus": "ce le se",
+   "ad": "جَلَسَ",
+   "ses": "Okunuşu: celese",
+   "anlam": "oturdu",
+   "sekil": "Harfleri sırayla oku: Cim - Lâm - Sin",
+   "celdirici": [
+    {
+     "okunus": "ce lu se"
+    },
+    {
+     "okunus": "ci le se"
+    }
+   ]
+  },
+  "kl05": {
+   "yazi": "خَرَجَ",
+   "parcalar": [
+    "خَ",
+    "رَ",
+    "جَ"
+   ],
+   "okunus": "ha re ce",
+   "ad": "خَرَجَ",
+   "ses": "Okunuşu: harece",
+   "anlam": "çıktı",
+   "sekil": "Harfleri sırayla oku: Hı - Ra - Cim",
+   "celdirici": [
+    {
+     "okunus": "hu re ce"
+    },
+    {
+     "okunus": "ha re cu"
+    }
+   ]
+  },
+  "kl06": {
+   "yazi": "حَمَلَ",
+   "parcalar": [
+    "حَ",
+    "مَ",
+    "لَ"
+   ],
+   "okunus": "he me le",
+   "ad": "حَمَلَ",
+   "ses": "Okunuşu: hemele",
+   "anlam": "taşıdı",
+   "sekil": "Harfleri sırayla oku: Hâ - Mim - Lâm",
+   "celdirici": [
+    {
+     "okunus": "he mu le"
+    },
+    {
+     "okunus": "hu me le"
+    }
+   ]
+  },
+  "kl07": {
+   "yazi": "دَخَلَ",
+   "parcalar": [
+    "دَ",
+    "خَ",
+    "لَ"
+   ],
+   "okunus": "de ha le",
+   "ad": "دَخَلَ",
+   "ses": "Okunuşu: dehale",
+   "anlam": "girdi",
+   "sekil": "Harfleri sırayla oku: Dâl - Hı - Lâm",
+   "celdirici": [
+    {
+     "okunus": "de hı le"
+    },
+    {
+     "okunus": "de ha lu"
+    }
+   ]
+  },
+  "kl08": {
+   "yazi": "نَصَرَ",
+   "parcalar": [
+    "نَ",
+    "صَ",
+    "رَ"
+   ],
+   "okunus": "ne sa re",
+   "ad": "نَصَرَ",
+   "ses": "Okunuşu: nesare",
+   "anlam": "yardım etti",
+   "sekil": "Harfleri sırayla oku: Nun - Sad - Ra",
+   "celdirici": [
+    {
+     "okunus": "nu sa re"
+    },
+    {
+     "okunus": "ne sa ru"
+    }
+   ]
+  },
+  "kl09": {
+   "yazi": "شَرِبَ",
+   "parcalar": [
+    "شَ",
+    "رِ",
+    "بَ"
+   ],
+   "okunus": "şe ri be",
+   "ad": "شَرِبَ",
+   "ses": "Okunuşu: şeribe",
+   "anlam": "içti",
+   "sekil": "Harfleri sırayla oku: Şın - Ra - Bâ",
+   "celdirici": [
+    {
+     "okunus": "şe re be"
+    },
+    {
+     "okunus": "şe ru be"
+    }
+   ]
+  },
+  "kl10": {
+   "yazi": "سَمِعَ",
+   "parcalar": [
+    "سَ",
+    "مِ",
+    "عَ"
+   ],
+   "okunus": "se mi a",
+   "ad": "سَمِعَ",
+   "ses": "Okunuşu: semia",
+   "anlam": "işitti",
+   "sekil": "Harfleri sırayla oku: Sin - Mim - Ayn",
+   "celdirici": [
+    {
+     "okunus": "se mi u"
+    },
+    {
+     "okunus": "se mi i"
+    }
+   ]
+  },
+  "kl11": {
+   "yazi": "عَلِمَ",
+   "parcalar": [
+    "عَ",
+    "لِ",
+    "مَ"
+   ],
+   "okunus": "a li me",
+   "ad": "عَلِمَ",
+   "ses": "Okunuşu: alime",
+   "anlam": "bildi",
+   "sekil": "Harfleri sırayla oku: Ayn - Lâm - Mim",
+   "celdirici": [
+    {
+     "okunus": "i li me"
+    },
+    {
+     "okunus": "a lu me"
+    }
+   ]
+  },
+  "kl12": {
+   "yazi": "فَهِمَ",
+   "parcalar": [
+    "فَ",
+    "هِ",
+    "مَ"
+   ],
+   "okunus": "fe hi me",
+   "ad": "فَهِمَ",
+   "ses": "Okunuşu: fehime",
+   "anlam": "anladı",
+   "sekil": "Harfleri sırayla oku: Fa - He - Mim",
+   "celdirici": [
+    {
+     "okunus": "fi hi me"
+    },
+    {
+     "okunus": "fe he me"
+    }
+   ]
+  },
+  "kl13": {
+   "yazi": "سَجَدَ",
+   "parcalar": [
+    "سَ",
+    "جَ",
+    "دَ"
+   ],
+   "okunus": "se ce de",
+   "ad": "سَجَدَ",
+   "ses": "Okunuşu: secede",
+   "anlam": "secde etti",
+   "sekil": "Harfleri sırayla oku: Sin - Cim - Dâl",
+   "celdirici": [
+    {
+     "okunus": "se cu de"
+    },
+    {
+     "okunus": "se ci de"
+    }
+   ]
+  },
+  "kl14": {
+   "yazi": "رَكَعَ",
+   "parcalar": [
+    "رَ",
+    "كَ",
+    "عَ"
+   ],
+   "okunus": "re ke a",
+   "ad": "رَكَعَ",
+   "ses": "Okunuşu: rekea",
+   "anlam": "rükû etti",
+   "sekil": "Harfleri sırayla oku: Ra - Kef - Ayn",
+   "celdirici": [
+    {
+     "okunus": "re ke u"
+    },
+    {
+     "okunus": "ru ke a"
+    }
+   ]
+  },
+  "kl15": {
+   "yazi": "خَلَقَ",
+   "parcalar": [
+    "خَ",
+    "لَ",
+    "قَ"
+   ],
+   "okunus": "ha le ka",
+   "ad": "خَلَقَ",
+   "ses": "Okunuşu: haleka",
+   "anlam": "yarattı",
+   "sekil": "Harfleri sırayla oku: Hı - Lâm - Kaf",
+   "celdirici": [
+    {
+     "okunus": "hı le ka"
+    },
+    {
+     "okunus": "ha li ka"
+    }
+   ]
+  },
+  "kl16": {
+   "yazi": "وَجَدَ",
+   "parcalar": [
+    "وَ",
+    "جَ",
+    "دَ"
+   ],
+   "okunus": "ve ce de",
+   "ad": "وَجَدَ",
+   "ses": "Okunuşu: vecede",
+   "anlam": "buldu",
+   "sekil": "Harfleri sırayla oku: Vav - Cim - Dâl",
+   "celdirici": [
+    {
+     "okunus": "ve ci de"
+    },
+    {
+     "okunus": "ve ce di"
+    }
+   ]
+  },
+  "kl17": {
+   "yazi": "غَفَرَ",
+   "parcalar": [
+    "غَ",
+    "فَ",
+    "رَ"
+   ],
+   "okunus": "ga fe re",
+   "ad": "غَفَرَ",
+   "ses": "Okunuşu: gafere",
+   "anlam": "bağışladı",
+   "sekil": "Harfleri sırayla oku: Gayn - Fa - Ra",
+   "celdirici": [
+    {
+     "okunus": "ga fi re"
+    },
+    {
+     "okunus": "ga fe ri"
+    }
+   ]
+  },
+  "kl18": {
+   "yazi": "ذَكَرَ",
+   "parcalar": [
+    "ذَ",
+    "كَ",
+    "رَ"
+   ],
+   "okunus": "ze ke re",
+   "ad": "ذَكَرَ",
+   "ses": "Okunuşu: zekere",
+   "anlam": "andı (zikretti)",
+   "sekil": "Harfleri sırayla oku: Zel - Kef - Ra",
+   "celdirici": [
+    {
+     "okunus": "zu ke re"
+    },
+    {
+     "okunus": "ze ke ru"
+    }
+   ]
+  }
+ },
+ "asamalar": [
+  {
+   "id": "a1",
+   "ad": "Aşama 1",
+   "alt_ad": "3 harfli hecelemeler",
+   "emoji": "🧩",
+   "aciklama": "Üç harfi tek tek hecele. Her harf kendi sesiyle okunur. Dinle ve doğru yazıyı seç.",
+   "test_sayisi": 3,
+   "soru_sayisi": 15,
+   "tip": "dinle_yazi",
+   "yazim": "ayrik",
+   "celdirici": "kendi",
+   "havuz": [
+    "hc01",
+    "hc02",
+    "hc03",
+    "hc04",
+    "hc05",
+    "hc06",
+    "hc07",
+    "hc08",
+    "hc09",
+    "hc10",
+    "hc11",
+    "hc12",
+    "hc13",
+    "hc14",
+    "hc15",
+    "hc16",
+    "hc17",
+    "hc18",
+    "hc19",
+    "hc20",
+    "hc21",
+    "hc22",
+    "hc23",
+    "hc24"
+   ],
+   "yeni": [],
+   "tanitim": [
+    "hc01",
+    "hc02",
+    "hc03"
+   ]
+  },
+  {
+   "id": "a2",
+   "ad": "Aşama 2",
+   "alt_ad": "3 harfli ayrık kelimeler",
+   "emoji": "🔡",
+   "aciklama": "Harfleri ayrı yazılmış kelimeleri oku ve doğru okunuşu seç.",
+   "test_sayisi": 3,
+   "soru_sayisi": 15,
+   "tip": "oku_okunus",
+   "yazim": "ayrik",
+   "celdirici": "kendi",
+   "havuz": [
+    "kl01",
+    "kl02",
+    "kl03",
+    "kl04",
+    "kl05",
+    "kl06",
+    "kl07",
+    "kl08",
+    "kl09",
+    "kl10",
+    "kl11",
+    "kl12"
+   ],
+   "yeni": [],
+   "tanitim": [
+    "kl01",
+    "kl02",
+    "kl03"
+   ]
+  },
+  {
+   "id": "a3",
+   "ad": "Aşama 3",
+   "alt_ad": "3 harfli bitişik kelimeler",
+   "emoji": "🔗",
+   "aciklama": "Şimdi harfler birbirine bitişik! Kelimeyi oku ve doğru okunuşu seç.",
+   "test_sayisi": 5,
+   "soru_sayisi": 15,
+   "tip": "oku_okunus",
+   "yazim": "bitisik",
+   "celdirici": "kendi",
+   "havuz": [
+    "kl01",
+    "kl02",
+    "kl03",
+    "kl04",
+    "kl05",
+    "kl06",
+    "kl07",
+    "kl08",
+    "kl09",
+    "kl10",
+    "kl11",
+    "kl12",
+    "kl13",
+    "kl14",
+    "kl15",
+    "kl16",
+    "kl17",
+    "kl18"
+   ],
+   "yeni": [],
+   "tanitim": [
+    "kl01",
+    "kl02",
+    "kl03"
+   ]
+  }
+ ],
+ "kapak": "cover.svg",
+ "efektler": {
+  "dogru": [
+   "efekt/dogru_kanun.mp3",
+   "efekt/dogru_ud.mp3",
+   "efekt/dogru_ney.mp3"
+  ],
+  "yanlis": [
+   "efekt/yanlis_ney.mp3"
+  ],
+  "secim": [
+   "efekt/tik.mp3"
+  ],
+  "gecis": [
+   "efekt/gecis.mp3"
+  ],
+  "asama": [
+   "efekt/asama_ilahi.mp3"
+  ],
+  "ders": [
+   "efekt/ders_bitti.mp3"
+  ]
+ }
+}

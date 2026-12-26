@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#064E3B"/>
+      <stop offset="55%" stop-color="#1B4D3E"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <linearGradient id="dome" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FEF08A"/>
+      <stop offset="60%" stop-color="#D4AF37"/>
+      <stop offset="100%" stop-color="#92400E"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#sky)"/>
+  <!-- Lush Courtyard Lawn -->
+  <rect x="0" y="420" width="800" height="180" fill="#15803D"/>
+  <rect x="275" y="420" width="250" height="180" fill="#FAF7F0" opacity="0.88"/>
+  <!-- Golden Dome Center Sanctuary -->
+  <path d="M235 280 Q400 75 565 280 Z" fill="url(#dome)" stroke="#FFF8E7" stroke-width="5"/>
+  <rect x="392" y="105" width="16" height="45" fill="#FDE047"/>
+  <circle cx="400" cy="95" r="22" fill="#FEF08A"/>
+  <circle cx="408" cy="91" r="18" fill="#064E3B"/>
+  <!-- 5 Glowing Marble Pillars of Islam & Iman -->
+  <g fill="#FAF7F0" stroke="#D4AF37" stroke-width="4">
+    <rect x="135" y="295" width="46" height="145" rx="8"/>
+    <rect x="255" y="275" width="46" height="165" rx="8"/>
+    <rect x="377" y="265" width="46" height="175" rx="8"/>
+    <rect x="499" y="275" width="46" height="165" rx="8"/>
+    <rect x="619" y="295" width="46" height="145" rx="8"/>
+  </g>
+  <!-- Glowing Nur Crystals atop each pillar -->
+  <g fill="#38BDF8" stroke="#FEF08A" stroke-width="3">
+    <polygon points="158,248 176,272 158,295 140,272"/>
+    <polygon points="278,228 296,252 278,275 260,252"/>
+    <polygon points="400,214 420,240 400,265 380,240" fill="#FEF08A"/>
+    <polygon points="522,228 540,252 522,275 504,252"/>
+    <polygon points="642,248 660,272 642,295 624,272"/>
+  </g>
+  <rect x="10" y="10" width="780" height="580" rx="24" fill="none" stroke="#D4AF37" stroke-width="6" opacity="0.75"/>
+</svg>

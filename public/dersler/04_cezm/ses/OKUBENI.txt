@@ -1,0 +1,2 @@
+Buraya cezimli kelimelerin seslerini yukleyebilirsiniz (eb.mp3, et.mp3, kul.mp3 vb).
+Ses yuklenmezse sistem otomatik olarak Arapca kadin TTS ile okur.

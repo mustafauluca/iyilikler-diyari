@@ -1,0 +1,9 @@
+{
+  "id": "harf-tanima",
+  "title": "3D Harf Tanıma Avlusu",
+  "desc": "Arapça harfleri 3D taş anıtlar üzerinde bularak telaffuzlarını dinle.",
+  "icon": "🎈",
+  "engine": "babylonjs-lowpoly-3d",
+  "ses_klasoru": "sesler/",
+  "model_klasoru": "modeller/"
+}

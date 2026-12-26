@@ -1,0 +1,216 @@
+name: Build Android APKs & Windows Desktop EXE
+
+on:
+  push:
+    branches:
+      - main
+      - master
+    tags:
+      - "v*"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-web:
+    name: Web Build & Tests
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Setup Python 3
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install web dependencies
+        run: |
+          if [ -f package-lock.json ]; then
+            npm ci --no-audit --no-fund
+          else
+            npm install --no-audit --no-fund --legacy-peer-deps
+          fi
+
+      - name: Build production web app, FTP release & Android assets
+        run: npm run build
+
+      - name: Sync Desktop assets (Electron www/ & icon)
+        run: python3 scripts/sync_desktop_app.py
+
+      - name: Run unit tests (after build so release & Android outputs are verified)
+        run: npx --yes tsx --test src/engine/*.test.ts
+
+      - name: Upload synced Android project
+        uses: actions/upload-artifact@v4
+        with:
+          name: android-clone-prepared
+          path: android-clone/
+          include-hidden-files: false
+
+      - name: Upload synced Desktop project
+        uses: actions/upload-artifact@v4
+        with:
+          name: desktop-app-prepared
+          path: desktop-app/
+          include-hidden-files: false
+
+      - name: Upload FTP release archive
+        uses: actions/upload-artifact@v4
+        with:
+          name: web-ftp-release
+          path: dist_archive/iyilikler_diyari_release.zip
+
+  build-android:
+    name: Build 3 Android APKs (5-9, 9-13, 13+)
+    needs: build-web
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download prepared Android project
+        uses: actions/download-artifact@v4
+        with:
+          name: android-clone-prepared
+          path: android-clone/
+
+      - name: Setup Java 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: "temurin"
+          java-version: "17"
+
+      - name: Setup Android SDK (API 35)
+        uses: android-actions/setup-android@v3
+
+      - name: Install Android build-tools & platforms
+        run: |
+          yes | sdkmanager --licenses > /dev/null || true
+          sdkmanager "platforms;android-35" "build-tools;35.0.0"
+
+      - name: Setup Gradle 8.9
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "8.9"
+
+      - name: Prepare signing keystore (uses secret or auto-generates keystore)
+        env:
+          ANDROID_KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+        run: |
+          KEYSTORE_FILE="$RUNNER_TEMP/iyilikler-release.jks"
+          if [ -n "$ANDROID_KEYSTORE_BASE64" ]; then
+            echo "$ANDROID_KEYSTORE_BASE64" | base64 --decode > "$KEYSTORE_FILE"
+            echo "KEYSTORE_PATH=$KEYSTORE_FILE" >> "$GITHUB_ENV"
+            echo "KEYSTORE_PASSWORD=$ANDROID_KEYSTORE_PASSWORD" >> "$GITHUB_ENV"
+            echo "KEY_ALIAS=$ANDROID_KEY_ALIAS" >> "$GITHUB_ENV"
+            echo "KEY_PASSWORD=$ANDROID_KEY_PASSWORD" >> "$GITHUB_ENV"
+          else
+            PASS="$(openssl rand -hex 16)"
+            keytool -genkeypair -v \
+              -keystore "$KEYSTORE_FILE" \
+              -alias iyilikler_ci \
+              -keyalg RSA -keysize 2048 -validity 3650 \
+              -storepass "$PASS" -keypass "$PASS" \
+              -dname "CN=Iyilikler Diyari,O=Portal,C=TR"
+            echo "KEYSTORE_PATH=$KEYSTORE_FILE" >> "$GITHUB_ENV"
+            echo "KEYSTORE_PASSWORD=$PASS" >> "$GITHUB_ENV"
+            echo "KEY_ALIAS=iyilikler_ci" >> "$GITHUB_ENV"
+            echo "KEY_PASSWORD=$PASS" >> "$GITHUB_ENV"
+          fi
+
+      - name: Build all 3 release APK flavors
+        working-directory: android-clone
+        run: gradle assembleAndroid5to9Release assembleAndroid9to13Release assembleAndroid13plusRelease --no-daemon
+
+      - name: Collect & rename APK outputs
+        run: |
+          mkdir -p out-apks
+          cp "$(find android-clone/app/build/outputs/apk/android5to9/release -name '*.apk' | head -n 1)" out-apks/iyilikler-diyari-android-5-9.apk
+          cp "$(find android-clone/app/build/outputs/apk/android9to13/release -name '*.apk' | head -n 1)" out-apks/iyilikler-diyari-android-9-13.apk
+          cp "$(find android-clone/app/build/outputs/apk/android13plus/release -name '*.apk' | head -n 1)" out-apks/iyilikler-diyari-android-13-plus.apk
+          ls -lh out-apks/
+
+      - name: Upload 3 Android APKs
+        uses: actions/upload-artifact@v4
+        with:
+          name: android-apks
+          path: out-apks/*.apk
+
+  build-windows-exe:
+    name: Build Windows Desktop EXE
+    needs: build-web
+    runs-on: windows-latest
+    steps:
+      - name: Download prepared Desktop project
+        uses: actions/download-artifact@v4
+        with:
+          name: desktop-app-prepared
+          path: desktop-app/
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install Electron dependencies
+        working-directory: desktop-app
+        run: npm install --no-audit --no-fund
+
+      - name: Build Windows Setup & Portable EXE
+        working-directory: desktop-app
+        env:
+          CSC_IDENTITY_AUTO_DISCOVERY: "false"
+        run: npm run dist:win
+
+      - name: Collect EXE outputs
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force -Path out-win | Out-Null
+          Get-ChildItem -Path "desktop-app/dist-win" -Filter "*.exe" | Copy-Item -Destination "out-win/"
+          Get-ChildItem "out-win"
+
+      - name: Upload Windows EXE artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: windows-exe
+          path: out-win/*.exe
+
+  publish-release:
+    name: Publish GitHub Release
+    needs: [build-web, build-android, build-windows-exe]
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download all artifacts
+        uses: actions/download-artifact@v4
+        with:
+          path: release-assets/
+
+      - name: Flatten release assets
+        run: |
+          mkdir -p publish-files
+          find release-assets -type f \( -name "*.apk" -o -name "*.exe" -o -name "*.zip" \) -exec cp {} publish-files/ \;
+          ls -lh publish-files/
+
+      - name: Create or update GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ startsWith(github.ref, 'refs/tags/') && github.ref_name || 'latest' }}
+          name: "İyilikler Diyarı — Android APK (5-9, 9-13, 13+) & Windows EXE"
+          body: |
+            Otomatik GitHub Actions derlemesi:
+            - `iyilikler-diyari-android-5-9.apk` (Android 5.0–9.0, API 21–28, Kiosk + Telefon Araması Serbest)
+            - `iyilikler-diyari-android-9-13.apk` (Android 9.0–13.0, API 28–33, Kiosk + Telefon Araması Serbest)
+            - `iyilikler-diyari-android-13-plus.apk` (Android 13–15+, API 33–35, Kiosk + Telefon Araması Serbest)
+            - `IyiliklerDiyari-Setup-*.exe` (Windows Kurulumlu Tam Ekran Kiosk Uygulaması)
+            - `IyiliklerDiyari-Portable-*.exe` (Windows Taşınabilir Tam Ekran Kiosk Uygulaması)
+            - `iyilikler_diyari_release.zip` (PHP + MySQL/SQLite FTP Web Paketi)
+          prerelease: false
+          make_latest: "true"
+          files: publish-files/*

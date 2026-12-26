@@ -1,0 +1,9 @@
+{
+  "id": "02_muezza",
+  "title": "Müezzâ ile 3D Elif-Ba Avlusu",
+  "desc": "Konuşan kedi Müezzâ ile 3D avluda Arapça harf anıtlarını keşfet.",
+  "icon": "🐱",
+  "engine": "babylonjs-lowpoly-3d",
+  "ses_klasoru": "sesler/",
+  "model_klasoru": "modeller/"
+}

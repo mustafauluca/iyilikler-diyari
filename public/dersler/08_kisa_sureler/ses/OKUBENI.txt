@@ -1,0 +1,2 @@
+Buraya sure ayet ve kelime seslerini yukleyebilirsiniz.
+Ses yuklenmezse sistem otomatik olarak Arapca kadin TTS ile okur.

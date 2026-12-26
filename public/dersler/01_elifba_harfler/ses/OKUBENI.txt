@@ -1,0 +1,2 @@
+Buraya 01.mp3 - 28.mp3 arasindaki harf seslerini yukleyebilirsiniz.
+Ses yuklenmezse sistem otomatik olarak Arapca kadin TTS ile okur.

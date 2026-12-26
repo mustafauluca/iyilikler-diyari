@@ -1,0 +1,9 @@
+{
+  "id": "harf-bublet",
+  "title": "Harf Bublet: Elif-Ba Baloncuk",
+  "desc": "Arapça harf baloncuklarını 3'lü eşleştirerek patlat.",
+  "icon": "🫧",
+  "engine": "canvas-2d",
+  "ses_klasoru": "sesler/",
+  "model_klasoru": "modeller/"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "uhud",
+  "title": "Uhud: Okçular Tepesi Muhafızı",
+  "desc": "Ayneyn Tepesi'nden kalkan hedeflerini isabetle vur.",
+  "icon": "🏹",
+  "engine": "canvas-2d",
+  "ses_klasoru": "sesler/",
+  "model_klasoru": "modeller/"
+}

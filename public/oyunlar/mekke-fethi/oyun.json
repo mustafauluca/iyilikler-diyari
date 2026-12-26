@@ -1,0 +1,9 @@
+{
+  "id": "mekke-fethi",
+  "title": "Mekke’nin Fethi: Barış Yürüyüşü 3D",
+  "desc": "4 bölgeden geçip Genel Af Sancağı ile Kâbe avlusuna ulaş.",
+  "icon": "🕊️",
+  "engine": "threejs-3d",
+  "ses_klasoru": "sesler/",
+  "model_klasoru": "modeller/"
+}

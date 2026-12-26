@@ -1,0 +1,9 @@
+{
+  "id": "vaha",
+  "title": "Elif-Ba Hafıza Vahası",
+  "desc": "Büyük Arapça harf kartlarını sesleriyle eşleştir.",
+  "icon": "🌴",
+  "engine": "canvas-2d",
+  "ses_klasoru": "sesler/",
+  "model_klasoru": "modeller/"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "saglikli-kosu",
+  "title": "Sağlıklı Koşu: İyilik ve Şifa 3D",
+  "desc": "Sağlıklı besinler toplayıp Şifa Meydanı'na koş.",
+  "icon": "🥗",
+  "engine": "threejs-3d",
+  "ses_klasoru": "sesler/",
+  "model_klasoru": "modeller/"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "01_hicret",
+  "title": "Hicret: İyilik Kervanı 3D",
+  "desc": "4 Aşamalı Low-Poly Çöl Macerası: Toplanma, Sevr Mağarası, İyilik ve Medine'ye Varış.",
+  "icon": "🐪",
+  "engine": "babylonjs-lowpoly-3d",
+  "ses_klasoru": "sesler/",
+  "model_klasoru": "modeller/"
+}

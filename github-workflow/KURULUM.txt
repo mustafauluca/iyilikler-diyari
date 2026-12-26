@@ -1,0 +1,25 @@
+GITHUB ACTIONS WORKFLOW KURULUMU (10 SANİYE)
+==============================================
+
+GitHub'a web arayüzünden veya bazı otomatik aktarım araçlarından gönderim yapıldığında
+gizli `.github/workflows/` klasörü güvenlik (OAuth `workflow` izni) nedeniyle
+atlanabilir.
+
+ÇÖZÜM (EN HIZLI — TARAYICIDAN 10 SANİYE):
+1. GitHub deponuzu açın.
+2. "Add file" → "Create new file" butonuna tıklayın.
+3. Dosya adı kutusuna tam olarak şunu yazın:
+   .github/workflows/build-apps.yml
+4. Bu klasördeki `build-apps.yml` dosyasının içeriğini yapıştırın.
+5. Sağ üstten "Commit changes..." → "Commit changes" tıklayın.
+
+OTOMATİK ÇALIŞMA:
+Dosya eklendiği anda GitHub Actions otomatik olarak başlar ve şunları üretir:
+- `iyilikler-diyari-android-5-9.apk` (Android 5.0–9.0)
+- `iyilikler-diyari-android-9-13.apk` (Android 9.0–13.0)
+- `iyilikler-diyari-android-13-plus.apk` (Android 13–15+)
+- `IyiliklerDiyari-Setup-2.7.0.exe` (Windows Kurulumlu)
+- `IyiliklerDiyari-Portable-2.7.0.exe` (Windows Taşınabilir)
+- `iyilikler_diyari_release.zip` (Web FTP Paketi)
+
+Sonuçları deponuzdaki **Releases → latest** ve **Actions** sekmesinden indirebilirsiniz.

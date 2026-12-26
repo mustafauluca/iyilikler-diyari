@@ -1,0 +1,9 @@
+User-agent: *
+Disallow: /admin/
+Disallow: /api/
+Disallow: /database/
+Disallow: /motor/
+Disallow: /araclar/
+Disallow: /install.php
+Allow: /
+Sitemap: /sitemap.xml

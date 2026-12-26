@@ -1,0 +1,9 @@
+{
+  "id": "kabe-gezgin",
+  "title": "Kâbe ve Çevresi 3D Gezgin",
+  "desc": "Kâbe çevresindeki mukaddes noktaları 3D keşfet.",
+  "icon": "🕋",
+  "engine": "threejs-3d",
+  "ses_klasoru": "sesler/",
+  "model_klasoru": "modeller/"
+}

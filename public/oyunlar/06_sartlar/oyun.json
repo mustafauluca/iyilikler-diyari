@@ -1,0 +1,9 @@
+{
+  "id": "06_sartlar",
+  "title": "3D İslam & İman Şartları Bahçesi",
+  "desc": "Altın kubbe bahçesindeki tüm şart sütunlarını ziyaret edip kristalleri aydınlat.",
+  "icon": "🕌",
+  "engine": "babylonjs-lowpoly-3d",
+  "ses_klasoru": "sesler/",
+  "model_klasoru": "modeller/"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "kelime-avcisi",
+  "title": "İyilik Kelime Bulmaca",
+  "desc": "Harf panosundan güzel ahlak ve tarih kelimelerini keşfet.",
+  "icon": "🔤",
+  "engine": "interactive-puzzle",
+  "ses_klasoru": "sesler/",
+  "model_klasoru": "modeller/"
+}

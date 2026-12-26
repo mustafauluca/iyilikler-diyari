@@ -1,0 +1,335 @@
+{
+  "oyun": {
+    "soru_sayisi": 10,
+    "zaman_asimi_saniye": 0
+  },
+  "metinler": {
+    "soru_sablonu": "Dinle bakalım! {harf} harfi! Şimdi söyle: {harf}!",
+    "soru_ekran": "{harf} harfini duydun. Hangisi?",
+    "tekrar_dinle_butonu": "🔊 Tekrar Dinle",
+    "ovguler": [
+      {
+        "dosya": "konusmalar/ovgu1.mp3",
+        "metin": "Harikasın!"
+      },
+      {
+        "dosya": "konusmalar/ovgu2.mp3",
+        "metin": "Bravo, aferin sana!"
+      },
+      {
+        "dosya": "konusmalar/ovgu3.mp3",
+        "metin": "Süpersin, devam et!"
+      }
+    ],
+    "yanlis_dosya": "konusmalar/yanlis.mp3",
+    "yanlis_metin": "Hay aksi! Hadi bu harfi birlikte öğrenelim.",
+    "bilgi_sablonu": "{harf} harfi. {ses}. Şöyle yazılır: {sekil}. {benzer}",
+    "bilgi_baslik": "{ad} Harfi",
+    "bilgi_devam_dosya": "konusmalar/devam.mp3",
+    "bilgi_devam_metin": "Şimdi yeni bir soru! Dinle bakalım!",
+    "bilgi_devam_butonu": "😊 Anladım, Devam!",
+    "baslangic_dosya": "konusmalar/basla.mp3",
+    "baslangic_metin": "Merhaba {ad}! Hadi elif-ba öğrenelim!",
+    "bitis_dosya": "konusmalar/bitis.mp3",
+    "bitis_metin": "Oyun bitti! {skor} doğru cevabın var. {ovgu}",
+    "bitis_ovgu_yuksek": "Sen bir yıldızsın!",
+    "bitis_ovgu_dusuk": "Tekrar oyna, daha da iyi olacaksın!",
+    "bitis_mesaj": "🏆 {ad}, Harikasın!",
+    "bitis_detay": "{sayi} sorunun {skor} tanesini doğru bildin!",
+    "ana_baslik": "Elif-Ba Öğreniyorum",
+    "ana_basla_butonu": "▶️ BAŞLA",
+    "ana_ses_uyari": "🔊 Sesi duymak için sesi açmayı unutma!",
+    "ana_isim_placeholder": "Adını yaz (isteğe bağlı)",
+    "ana_ekran_not": "Telefon ve tablette tam ekran açılır",
+    "soru_sorusu": "Hangi harfi duydun?",
+    "tekrar_butonu": "🔄 Tekrar Oyna",
+    "cikis_butonu": "🚪 Çıkış",
+    "bilgi_etiket_ses": "Sesi",
+    "bilgi_etiket_sekil": "Şekli",
+    "bilgi_etiket_benzer": "Dikkat",
+    "bilgi_etiket_ornek": "Örnek",
+    "yildiz": "⭐"
+  },
+  "harfler": [
+    {
+      "ad": "Elif",
+      "telaffuz": "Elif",
+      "harf": "ا",
+      "ses": "'A' sesi çıkarır",
+      "sekil": "Düz bir çizgi gibi: | (noktası yok)",
+      "benzer": "Lâm'a benzer. Elif tek çizgidir, lâmın yanında bir çizgi daha vardır.",
+      "ornek": "أرنب - Tavşan 🐰",
+      "ses_dosya": "elifba_harfler/01.mp3"
+    },
+    {
+      "ad": "Bâ",
+      "telaffuz": "Be",
+      "harf": "ب",
+      "ses": "'B' sesi çıkarır",
+      "sekil": "Yatay bir çizgi, altında bir kıvrım, altında 1 nokta",
+      "benzer": "Tâ ve Sâ'ya çok benzer! Nokta sayısına dikkat: Bâ'da 1 nokta.",
+      "ornek": "باب - Kapı 🚪",
+      "ses_dosya": "elifba_harfler/02.mp3"
+    },
+    {
+      "ad": "Tâ",
+      "telaffuz": "Te",
+      "harf": "ت",
+      "ses": "'T' sesi çıkarır",
+      "sekil": "Bâ gibi ama üstünde 2 nokta var",
+      "benzer": "Bâ (1 nokta) ve Sâ (3 nokta) ile karıştırma! Tâ'da 2 nokta var.",
+      "ornek": "تفاحة - Elma 🍎",
+      "ses_dosya": "elifba_harfler/03.mp3"
+    },
+    {
+      "ad": "Sâ",
+      "telaffuz": "Se",
+      "harf": "ث",
+      "ses": "İnce 'S' sesi çıkarır",
+      "sekil": "Bâ gibi ama üstünde 3 nokta var",
+      "benzer": "Bâ (1 nokta) ve Tâ (2 nokta) ile karıştırma! Sâ'da 3 nokta var.",
+      "ornek": "ثعلب - Tilki 🦊",
+      "ses_dosya": "elifba_harfler/04.mp3"
+    },
+    {
+      "ad": "Cim",
+      "telaffuz": "Cim",
+      "harf": "ج",
+      "ses": "'C' sesi çıkarır",
+      "sekil": "Bir çengel gibi, ortasında 1 nokta",
+      "benzer": "Hâ'ya benzer ama Cim'de ortada 1 nokta var.",
+      "ornek": "جمل - Deve 🐪",
+      "ses_dosya": "elifba_harfler/05.mp3"
+    },
+    {
+      "ad": "Hâ",
+      "telaffuz": "Ha",
+      "harf": "ح",
+      "ses": "Boğazdan gelen nefesli 'H' sesi",
+      "sekil": "Cim gibi çengel ama noktasız",
+      "benzer": "Cim'e benzer! Hâ'nın noktası yoktur.",
+      "ornek": "حوت - Balina 🐋",
+      "ses_dosya": "elifba_harfler/06.mp3"
+    },
+    {
+      "ad": "Hı",
+      "telaffuz": "Hı",
+      "harf": "خ",
+      "ses": "Gırtlağı titreten 'H' sesi",
+      "sekil": "Hâ gibi çengel, üstünde 1 nokta",
+      "benzer": "Hâ (noktasız) ve Cim (ortada nokta) ile karıştırma! Hı'da nokta üsttedir.",
+      "ornek": "خبز - Ekmek 🍞",
+      "ses_dosya": "elifba_harfler/07.mp3"
+    },
+    {
+      "ad": "Dâl",
+      "telaffuz": "Dal",
+      "harf": "د",
+      "ses": "'D' sesi çıkarır",
+      "sekil": "Küçük bir yay gibi: )",
+      "benzer": "Zel'e benzer! Dâl'in üzerinde nokta yoktur.",
+      "ornek": "دب - Ayı 🐻",
+      "ses_dosya": "elifba_harfler/08.mp3"
+    },
+    {
+      "ad": "Zel",
+      "telaffuz": "Zel",
+      "harf": "ذ",
+      "ses": "İnce 'Z' sesi çıkarır",
+      "sekil": "Dâl gibi yay, üstünde 1 nokta",
+      "benzer": "Dâl ile karıştırma! Zel'in üstünde 1 nokta vardır.",
+      "ornek": "ذرة - Mısır 🌽",
+      "ses_dosya": "elifba_harfler/09.mp3"
+    },
+    {
+      "ad": "Ra",
+      "telaffuz": "Ra",
+      "harf": "ر",
+      "ses": "'R' sesi çıkarır",
+      "sekil": "Kısa bir kanca gibi, noktasız",
+      "benzer": "Zey'e benzer! Ra kısa ve noktasızdır.",
+      "ornek": "روزنامة - Takvim 📅",
+      "ses_dosya": "elifba_harfler/10.mp3"
+    },
+    {
+      "ad": "Zey",
+      "telaffuz": "Zey",
+      "harf": "ز",
+      "ses": "'Z' sesi çıkarır",
+      "sekil": "Ra gibi kanca, üstünde 1 nokta",
+      "benzer": "Ra ile karıştırma! Zey'in üstünde 1 nokta vardır.",
+      "ornek": "زرافة - Zürafa 🦒",
+      "ses_dosya": "elifba_harfler/11.mp3"
+    },
+    {
+      "ad": "Sin",
+      "telaffuz": "Sin",
+      "harf": "س",
+      "ses": "'S' sesi çıkarır",
+      "sekil": "Üç küçük diş gibi yan yana",
+      "benzer": "Şın'a benzer! Sin'de nokta yoktur.",
+      "ornek": "سمكة - Balık 🐟",
+      "ses_dosya": "elifba_harfler/12.mp3"
+    },
+    {
+      "ad": "Şın",
+      "telaffuz": "Şın",
+      "harf": "ش",
+      "ses": "'Ş' sesi çıkarır",
+      "sekil": "Sin gibi dişler, üstünde 3 nokta",
+      "benzer": "Sin ile karıştırma! Şın'da üstte 3 nokta vardır.",
+      "ornek": "شمس - Güneş ☀️",
+      "ses_dosya": "elifba_harfler/13.mp3"
+    },
+    {
+      "ad": "Sad",
+      "telaffuz": "Sad",
+      "harf": "ص",
+      "ses": "Kalın 'S' sesi çıkarır",
+      "sekil": "Düz bir çizgiden sonra dişler gibi",
+      "benzer": "Dad'a benzer! Sad'da nokta yoktur.",
+      "ornek": "صباح - Sabah 🌅",
+      "ses_dosya": "elifba_harfler/14.mp3"
+    },
+    {
+      "ad": "Dad",
+      "telaffuz": "Dad",
+      "harf": "ض",
+      "ses": "Kalın 'D/Z' sesi çıkarır",
+      "sekil": "Sad gibi, üstünde 1 nokta",
+      "benzer": "Sad ile karıştırma! Dad'ın üstünde 1 nokta vardır.",
+      "ornek": "ضوء - Işık 💡",
+      "ses_dosya": "elifba_harfler/15.mp3"
+    },
+    {
+      "ad": "Tı",
+      "telaffuz": "Tı",
+      "harf": "ط",
+      "ses": "Kalın 'T' sesi çıkarır",
+      "sekil": "Elif gibi düz çizgi, yanında küçük kavis",
+      "benzer": "Zı ile karıştırma! Tı'nın üstünde nokta yoktur.",
+      "ornek": "طائرة - Uçak ✈️",
+      "ses_dosya": "elifba_harfler/16.mp3"
+    },
+    {
+      "ad": "Zı",
+      "telaffuz": "Zı",
+      "harf": "ظ",
+      "ses": "Kalın 'Z' sesi çıkarır",
+      "sekil": "Tı gibi, üstünde 1 nokta",
+      "benzer": "Tı ile karıştırma! Zı'nın üstünde 1 nokta vardır.",
+      "ornek": "ظرف - Zarf ✉️",
+      "ses_dosya": "elifba_harfler/17.mp3"
+    },
+    {
+      "ad": "Ayn",
+      "telaffuz": "Ayn",
+      "harf": "ع",
+      "ses": "Boğazdan gelen özel ses",
+      "sekil": "3 rakamına benzeyen küçük bir kavis",
+      "benzer": "Gayn'a benzer! Ayn'ın noktası yoktur.",
+      "ornek": "عين - Göz 👁️",
+      "ses_dosya": "elifba_harfler/18.mp3"
+    },
+    {
+      "ad": "Gayn",
+      "telaffuz": "Gayn",
+      "harf": "غ",
+      "ses": "Gırtlağı titreten 'Ğ' benzeri ses",
+      "sekil": "Ayn gibi kavis, üstünde 1 nokta",
+      "benzer": "Ayn ile karıştırma! Gayn'ın üstünde 1 nokta vardır.",
+      "ornek": "غزال - Ceylan 🦌",
+      "ses_dosya": "elifba_harfler/19.mp3"
+    },
+    {
+      "ad": "Fa",
+      "telaffuz": "Fa",
+      "harf": "ف",
+      "ses": "'F' sesi çıkarır",
+      "sekil": "Bir daire içinde 1 nokta",
+      "benzer": "Kaf'a benzer! Fa'da 1 nokta vardır.",
+      "ornek": "فيل - Fil 🐘",
+      "ses_dosya": "elifba_harfler/20.mp3"
+    },
+    {
+      "ad": "Kaf",
+      "telaffuz": "Kaf",
+      "harf": "ق",
+      "ses": "Kalın 'K' sesi çıkarır",
+      "sekil": "Fa gibi daire, içinde 2 nokta",
+      "benzer": "Fa (1 nokta) ile karıştırma! Kaf'ta 2 nokta vardır.",
+      "ornek": "قمر - Ay 🌙",
+      "ses_dosya": "elifba_harfler/21.mp3"
+    },
+    {
+      "ad": "Kef",
+      "telaffuz": "Kef",
+      "harf": "ك",
+      "ses": "'K' sesi çıkarır",
+      "sekil": "Çengel gibi, içinde küçük çizgi",
+      "benzer": "Kaf'a benzer! Kef'in içi boştur, noktasızdır.",
+      "ornek": "كتاب - Kitap 📖",
+      "ses_dosya": "elifba_harfler/22.mp3"
+    },
+    {
+      "ad": "Lâm",
+      "telaffuz": "Lam",
+      "harf": "ل",
+      "ses": "'L' sesi çıkarır",
+      "sekil": "Bir çizgi ve altta kıvrım",
+      "benzer": "Elif ile karıştırma! Lâmın altında kıvrım vardır.",
+      "ornek": "ليمون - Limon 🍋",
+      "ses_dosya": "elifba_harfler/23.mp3"
+    },
+    {
+      "ad": "Mim",
+      "telaffuz": "Mim",
+      "harf": "م",
+      "ses": "'M' sesi çıkarır",
+      "sekil": "Bir daire ile yanında küçük kavis",
+      "benzer": "Benzersizdir, daireye dikkat et!",
+      "ornek": "موز - Muz 🍌",
+      "ses_dosya": "elifba_harfler/24.mp3"
+    },
+    {
+      "ad": "Nun",
+      "telaffuz": "Nun",
+      "harf": "ن",
+      "ses": "'N' sesi çıkarır",
+      "sekil": "Küçük bir kutu, üstünde 1 nokta",
+      "benzer": "Bâ'ya benzer ama Nun bir kutucuktur.",
+      "ornek": "نجمة - Yıldız ⭐",
+      "ses_dosya": "elifba_harfler/25.mp3"
+    },
+    {
+      "ad": "Vav",
+      "telaffuz": "Vav",
+      "harf": "و",
+      "ses": "'V' sesi çıkarır",
+      "sekil": "Küçük bir damla gibi",
+      "benzer": "Râ'ya benzer ama Vav daha uzundur.",
+      "ornek": "وردة - Gül 🌹",
+      "ses_dosya": "elifba_harfler/26.mp3"
+    },
+    {
+      "ad": "He",
+      "telaffuz": "He",
+      "harf": "ه",
+      "ses": "Yumuşak 'H' sesi çıkarır",
+      "sekil": "Bir küçük çatı gibi",
+      "benzer": "Cim'e benzer ama He'de nokta yoktur.",
+      "ornek": "هدهد - Kuş 🐦",
+      "ses_dosya": "elifba_harfler/27.mp3"
+    },
+    {
+      "ad": "Ye",
+      "telaffuz": "Ye",
+      "harf": "ي",
+      "ses": "'Y' sesi çıkarır",
+      "sekil": "Nun gibi kutu, altında 2 nokta",
+      "benzer": "Bâ ile karıştırma! Ye'nin noktaları alttadır.",
+      "ornek": "يد - El ✋",
+      "ses_dosya": "elifba_harfler/28.mp3"
+    }
+  ]
+}

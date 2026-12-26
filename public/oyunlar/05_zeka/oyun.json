@@ -1,0 +1,9 @@
+{
+  "id": "05_zeka",
+  "title": "3D Zekâ ve İslami Hafıza Avlusu",
+  "desc": "Dönen 3D taş tabletlerle Arapça harf ve sembol çiftlerini eşleştir.",
+  "icon": "🧠",
+  "engine": "babylonjs-lowpoly-3d",
+  "ses_klasoru": "sesler/",
+  "model_klasoru": "modeller/"
+}

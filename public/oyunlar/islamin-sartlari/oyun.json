@@ -1,0 +1,9 @@
+{
+  "id": "islamin-sartlari",
+  "title": "3D İslam'ın 5 Temel Şartı",
+  "desc": "Kelime-i Şehadet, Namaz, Zekât, Oruç ve Hac sütunlarını aydınlat.",
+  "icon": "⭐",
+  "engine": "babylonjs-lowpoly-3d",
+  "ses_klasoru": "sesler/",
+  "model_klasoru": "modeller/"
+}

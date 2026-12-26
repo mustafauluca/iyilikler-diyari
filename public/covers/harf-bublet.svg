@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0B1F1B"/>
+      <stop offset="60%" stop-color="#123A30"/>
+      <stop offset="100%" stop-color="#0A1412"/>
+    </linearGradient>
+    <radialGradient id="b1" cx="0.35" cy="0.3" r="0.7">
+      <stop offset="0%" stop-color="#BAE6FD"/>
+      <stop offset="60%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#0369A1"/>
+    </radialGradient>
+    <radialGradient id="b2" cx="0.35" cy="0.3" r="0.7">
+      <stop offset="0%" stop-color="#A7F3D0"/>
+      <stop offset="60%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#047857"/>
+    </radialGradient>
+    <radialGradient id="b3" cx="0.35" cy="0.3" r="0.7">
+      <stop offset="0%" stop-color="#FDE68A"/>
+      <stop offset="60%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#B45309"/>
+    </radialGradient>
+    <radialGradient id="b4" cx="0.35" cy="0.3" r="0.7">
+      <stop offset="0%" stop-color="#FBCFE8"/>
+      <stop offset="60%" stop-color="#EC4899"/>
+      <stop offset="100%" stop-color="#9D174D"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <!-- Bubble Cluster -->
+  <g stroke="#FAF7F0" stroke-width="5">
+    <circle cx="240" cy="145" r="56" fill="url(#b1)"/>
+    <circle cx="358" cy="145" r="56" fill="url(#b1)"/>
+    <circle cx="476" cy="145" r="56" fill="url(#b2)"/>
+    <circle cx="594" cy="145" r="56" fill="url(#b3)"/>
+    <circle cx="298" cy="248" r="56" fill="url(#b3)"/>
+    <circle cx="416" cy="248" r="56" fill="url(#b2)"/>
+    <circle cx="534" cy="248" r="56" fill="url(#b4)"/>
+  </g>
+  <g fill="#FFFFFF" text-anchor="middle" font-size="56" font-weight="900">
+    <text x="240" y="165">ا</text>
+    <text x="358" y="165">ا</text>
+    <text x="476" y="165">ب</text>
+    <text x="594" y="165">ت</text>
+    <text x="298" y="268">ت</text>
+    <text x="416" y="268">ب</text>
+    <text x="534" y="268">ج</text>
+  </g>
+  <!-- Aim Ray & Cannon -->
+  <line x1="400" y1="490" x2="298" y2="275" stroke="#F3E5AB" stroke-width="6" stroke-dasharray="14 14"/>
+  <rect x="380" y="425" width="40" height="70" rx="10" fill="#D4AF37" transform="rotate(-24 400 490)"/>
+  <circle cx="400" cy="500" r="54" fill="url(#b1)" stroke="#FAF7F0" stroke-width="6"/>
+  <text x="400" y="520" text-anchor="middle" font-size="54" font-weight="900" fill="#FFFFFF">ا</text>
+</svg>

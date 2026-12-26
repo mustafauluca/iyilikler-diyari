@@ -1,0 +1,17 @@
+{
+  "bayram_tatil_modu": false,
+  "hafta_ici_oyun_suresi_dk": 30,
+  "hafta_sonu_oyun_suresi_dk": 60,
+  "mola_suresi_dk": 10,
+  "gecme_orani": 0.8,
+  "grafik_fizik_kalitesi": 4,
+  "tema_modu": "acik",
+  "oyun_sesleri": {},
+  "duyuru": {
+    "aktif": true,
+    "baslik": "📢 Önemli Duyuru: Harf Sınavı",
+    "metin": "Sevgili öğrencilerimiz, Çarşamba günü saat 14:00'te 1. Ders Harfler sınavı yapılacaktır. Hepinize başarılar dileriz!",
+    "tarih": "01.01.2026",
+    "oncelik": "onemli"
+  }
+}

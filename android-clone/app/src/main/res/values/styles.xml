@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- API 21+ Android 5 Lollipop Material Koyu Tam Ekran Tema -->
+    <style name="Theme.IyiliklerDiyari.Lollipop" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/kaaba_bg</item>
+        <item name="android:colorPrimary">@color/ravza_emerald</item>
+        <item name="android:colorPrimaryDark">@color/kaaba_bg</item>
+        <item name="android:colorAccent">@color/gold_accent</item>
+        <item name="android:statusBarColor">@color/kaaba_bg</item>
+        <item name="android:navigationBarColor">@color/kaaba_bg</item>
+    </style>
+</resources>

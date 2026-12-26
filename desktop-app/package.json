@@ -1,0 +1,55 @@
+{
+  "name": "iyilikler-diyari-desktop",
+  "version": "2.7.0",
+  "description": "İyilikler Diyarı Windows Tam Ekran Ebeveyn Kiosk Masaüstü Uygulaması",
+  "main": "main.js",
+  "author": "İyilikler Diyarı",
+  "license": "PRIVATE",
+  "scripts": {
+    "start": "electron .",
+    "dist:win": "electron-builder --win nsis portable --x64"
+  },
+  "devDependencies": {
+    "electron": "^33.2.0",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "net.iyiliklerdiyari.desktop",
+    "productName": "İyilikler Diyarı",
+    "directories": {
+      "output": "dist-win",
+      "buildResources": "build"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "www/**/*",
+      "build/**/*"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": ["x64"]
+        },
+        {
+          "target": "portable",
+          "arch": ["x64"]
+        }
+      ],
+      "artifactName": "IyiliklerDiyari-${version}-${ext}"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "İyilikler Diyarı",
+      "artifactName": "IyiliklerDiyari-Setup-${version}.exe"
+    },
+    "portable": {
+      "artifactName": "IyiliklerDiyari-Portable-${version}.exe"
+    }
+  }
+}

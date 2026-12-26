@@ -1,0 +1,21 @@
+DERS 2: HAREKELER
+
+ÖZET
+Üstün, esre ve ötre ile harfleri oku
+
+AŞAMALAR
+- Aşama 1: Üstün  (3 test x 15 soru, geçme: %80)
+- Aşama 2: Esre  (3 test x 15 soru, geçme: %80)
+- Aşama 3: Ötre  (3 test x 15 soru, geçme: %80)
+- Aşama 4: Karışık tekrar  (3 test x 15 soru, geçme: %80)
+
+AÇIKLAMA
+Harflerin üstün, esre ve ötre ile okunuşu öğretilir. Çocuk dinler ve doğru harekeli harfi seçer. Son aşama karışık tekrardır.
+
+DOSYALAR
+ders.json  : aşamalar, sorular, metinler (düzenlenebilir)
+ders.php   : bu dersin kendi PHP dosyası (veri + skor kaydı)
+skor.csv   : test sonuçları
+ses/       : harf/hece/anons sesleri (mp3). Dosya yoksa tarayıcı sesi (TTS) okur.
+efekt/     : doğru/yanlış/geçiş efektleri (ud, kanun, ney, ilahi). Aynı adla kendi kayıtlarınızı koyabilirsiniz.
+cover.svg  : ders kapak resmi (png/jpg yapmak için ders.json "kapak" alanını değiştirin)

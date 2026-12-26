@@ -1,0 +1,18 @@
+{
+  "name": "İyilikler Diyarı - Elif-Ba ve İslami Macera Platformu",
+  "short_name": "İyilikler Diyarı",
+  "start_url": "index.php",
+  "display": "fullscreen",
+  "orientation": "any",
+  "background_color": "#121316",
+  "theme_color": "#D4AF37",
+  "lang": "tr",
+  "icons": [
+    {
+      "src": "motor/ikon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

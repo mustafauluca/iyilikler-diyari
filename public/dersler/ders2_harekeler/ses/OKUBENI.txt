@@ -1,0 +1,2 @@
+Bu klasore dersin ses dosyalarini (mp3) koyun. ders.json icindeki "ses_dosya" alani hangi adi bekledigini gosterir.
+Dosya yoksa tarayicinin Turkce sesi (TTS) okur.

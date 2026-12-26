@@ -1,0 +1,9 @@
+{
+  "id": "imanin-sartlari",
+  "title": "3D İmanın 6 Şartı Yıldızları",
+  "desc": "İman esaslarını 3D altın kubbe bahçesinde keşfet.",
+  "icon": "✨",
+  "engine": "babylonjs-lowpoly-3d",
+  "ses_klasoru": "sesler/",
+  "model_klasoru": "modeller/"
+}

@@ -1,0 +1,88 @@
+plugins {
+    id 'com.android.application'
+}
+
+def releaseKeystorePath = System.getenv("KEYSTORE_PATH")
+def hasReleaseKeystore = releaseKeystorePath != null && !releaseKeystorePath.trim().isEmpty() && file(releaseKeystorePath).exists()
+
+android {
+    namespace 'net.iyiliklerdiyari.android'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId "net.iyiliklerdiyari.android"
+        minSdk 21
+        targetSdk 35
+        versionCode 270
+        versionName "2.7.0"
+    }
+
+    flavorDimensions += "sdkBand"
+
+    productFlavors {
+        android5to9 {
+            dimension "sdkBand"
+            applicationIdSuffix ".a59"
+            minSdk 21          // Android 5.0 Lollipop
+            targetSdk 28       // Android 9.0 Pie uyumlu profil
+            versionNameSuffix "-android5-9"
+            resValue "string", "app_name", "İyilikler Diyarı (5-9)"
+        }
+        android9to13 {
+            dimension "sdkBand"
+            applicationIdSuffix ".a913"
+            minSdk 28          // Android 9.0 Pie
+            targetSdk 33       // Android 13 Tiramisu uyumlu profil
+            versionNameSuffix "-android9-13"
+            resValue "string", "app_name", "İyilikler Diyarı (9-13)"
+        }
+        android13plus {
+            dimension "sdkBand"
+            applicationIdSuffix ".a13p"
+            minSdk 33          // Android 13+
+            targetSdk 35       // Android 15 modern WebView profili
+            versionNameSuffix "-android13plus"
+            resValue "string", "app_name", "İyilikler Diyarı (13+)"
+        }
+    }
+
+    signingConfigs {
+        release {
+            if (hasReleaseKeystore) {
+                storeFile file(releaseKeystorePath)
+                storePassword System.getenv("KEYSTORE_PASSWORD")
+                keyAlias System.getenv("KEY_ALIAS")
+                keyPassword System.getenv("KEY_PASSWORD")
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            shrinkResources false
+            if (hasReleaseKeystore) {
+                signingConfig signingConfigs.release
+            } else {
+                signingConfig signingConfigs.debug
+            }
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+        debug {
+            minifyEnabled false
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+
+    androidResources {
+        noCompress 'mp3', 'wav', 'ogg', 'webm', 'mp4', 'json', 'webmanifest'
+    }
+}
+
+dependencies {
+    // Saf Android Framework SDK (API 21–35) kullanılır; sıfır harici kütüphane şişkinliği.
+}

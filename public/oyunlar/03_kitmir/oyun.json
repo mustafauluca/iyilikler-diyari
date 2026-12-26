@@ -1,0 +1,9 @@
+{
+  "id": "03_kitmir",
+  "title": "Kıtmir ile 3D Dua Vahası",
+  "desc": "Sadık dostun Kıtmir ile palmiye vahasında günlük duaları sırayla topla.",
+  "icon": "🐶",
+  "engine": "babylonjs-lowpoly-3d",
+  "ses_klasoru": "sesler/",
+  "model_klasoru": "modeller/"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "hece-oyunlari",
+  "title": "3D Harekeli Hece Avlusu",
+  "desc": "Üstün, esre ve ötreli heceleri 3D avluda keşfet.",
+  "icon": "🚂",
+  "engine": "babylonjs-lowpoly-3d",
+  "ses_klasoru": "sesler/",
+  "model_klasoru": "modeller/"
+}

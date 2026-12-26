@@ -1,0 +1,9 @@
+{
+  "id": "abdest",
+  "title": "3D Adım Adım Abdest",
+  "desc": "Niyetten ayaklara kadar 9 abdest adımını şadırvan avlusunda tamamla.",
+  "icon": "💧",
+  "engine": "babylonjs-lowpoly-3d",
+  "ses_klasoru": "sesler/",
+  "model_klasoru": "modeller/"
+}

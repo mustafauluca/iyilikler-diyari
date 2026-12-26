@@ -1,0 +1,20 @@
+DERS 3: ÜÇ HARFLI
+
+ÖZET
+Heceleme, ayrık ve bitişik üç harfli kelimeler
+
+AŞAMALAR
+- Aşama 1: 3 harfli hecelemeler  (3 test x 15 soru, geçme: %80)
+- Aşama 2: 3 harfli ayrık kelimeler  (3 test x 15 soru, geçme: %80)
+- Aşama 3: 3 harfli bitişik kelimeler  (5 test x 15 soru, geçme: %80)
+
+AÇIKLAMA
+Önce 3 heceyi birlikte okuma, sonra ayrık, sonra bitişik yazılmış üç harfli kelimeler. Kelimeyi okur ve doğru okunuşu seçer. Aşama 3 için 5 test gerekir.
+
+DOSYALAR
+ders.json  : aşamalar, sorular, metinler (düzenlenebilir)
+ders.php   : bu dersin kendi PHP dosyası (veri + skor kaydı)
+skor.csv   : test sonuçları
+ses/       : harf/hece/anons sesleri (mp3). Dosya yoksa tarayıcı sesi (TTS) okur.
+efekt/     : doğru/yanlış/geçiş efektleri (ud, kanun, ney, ilahi). Aynı adla kendi kayıtlarınızı koyabilirsiniz.
+cover.svg  : ders kapak resmi (png/jpg yapmak için ders.json "kapak" alanını değiştirin)

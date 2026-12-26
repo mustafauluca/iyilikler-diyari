@@ -1,0 +1,9 @@
+{
+  "id": "medine-postacisi",
+  "title": "Medine Postacısı: Zeyd",
+  "desc": "Platformlardan zıplayarak Medine evlerine emanetleri ulaştır.",
+  "icon": "📜",
+  "engine": "canvas-2d",
+  "ses_klasoru": "sesler/",
+  "model_klasoru": "modeller/"
+}

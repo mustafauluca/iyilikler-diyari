@@ -1,0 +1,9 @@
+{
+  "id": "endulus",
+  "title": "Endülüs Kaşifleri: Simya Atölyesi",
+  "desc": "4 temel elementten 56 İslam medeniyeti icadını keşfet.",
+  "icon": "⚗️",
+  "engine": "interactive-alchemy",
+  "ses_klasoru": "sesler/",
+  "model_klasoru": "modeller/"
+}

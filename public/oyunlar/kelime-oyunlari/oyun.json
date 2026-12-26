@@ -1,0 +1,9 @@
+{
+  "id": "kelime-oyunlari",
+  "title": "3D Kelime Yapbozu Avlusu",
+  "desc": "Kur'an kelimelerini 3D anıtlarda bularak okunuşları öğren.",
+  "icon": "🧩",
+  "engine": "babylonjs-lowpoly-3d",
+  "ses_klasoru": "sesler/",
+  "model_klasoru": "modeller/"
+}

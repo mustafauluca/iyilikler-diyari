@@ -1,0 +1,9 @@
+{
+  "id": "oruc",
+  "title": "3D Ramazan Avlusu: Sahur & İftar",
+  "desc": "Sahur, niyet, sabır, iftar ve teravih duraklarını 3D avluda yaşa.",
+  "icon": "🌙",
+  "engine": "babylonjs-lowpoly-3d",
+  "ses_klasoru": "sesler/",
+  "model_klasoru": "modeller/"
+}

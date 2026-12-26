@@ -1,0 +1,4 @@
+// Top-level build file for İyilikler Diyarı Android 5+ (API 21+) Clone
+plugins {
+    id 'com.android.application' version '8.7.2' apply false
+}

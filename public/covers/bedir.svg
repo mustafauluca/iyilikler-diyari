@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E1B4B"/>
+      <stop offset="55%" stop-color="#B45309"/>
+      <stop offset="100%" stop-color="#FDE68A"/>
+    </linearGradient>
+    <radialGradient id="shieldGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FDE047" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#FDE047" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#sky)"/>
+  <circle cx="650" cy="110" r="44" fill="#FEF08A" opacity="0.9"/>
+  <circle cx="672" cy="98" r="38" fill="#1E1B4B"/>
+  <circle cx="150" cy="85" r="3" fill="#FFFBEB"/>
+  <circle cx="290" cy="60" r="4" fill="#FFFBEB"/>
+  <circle cx="510" cy="75" r="3" fill="#FFFBEB"/>
+  <path d="M0 410 Q200 355 420 400 T800 385 L800 600 L0 600 Z" fill="#D97706"/>
+  <path d="M0 455 Q240 425 480 460 T800 445 L800 600 L0 600 Z" fill="#B45309"/>
+  <!-- 3 Stone Water Wells -->
+  <g fill="#57534E" stroke="#FDE047" stroke-width="4">
+    <ellipse cx="190" cy="505" rx="68" ry="26"/>
+    <ellipse cx="400" cy="520" rx="74" ry="28"/>
+    <ellipse cx="610" cy="505" rx="68" ry="26"/>
+  </g>
+  <g fill="#38BDF8">
+    <ellipse cx="190" cy="500" rx="48" ry="15"/>
+    <ellipse cx="400" cy="515" rx="54" ry="17"/>
+    <ellipse cx="610" cy="500" rx="48" ry="15"/>
+  </g>
+  <!-- Deflected light streaks -->
+  <path d="M180 120 L370 285 L590 110" fill="none" stroke="#FDE047" stroke-width="7" stroke-linecap="round" opacity="0.85"/>
+  <path d="M620 155 L425 285 L220 135" fill="none" stroke="#38BDF8" stroke-width="6" stroke-linecap="round" opacity="0.8"/>
+  <!-- Hero Emerald & Gold Shield -->
+  <circle cx="400" cy="295" r="145" fill="url(#shieldGlow)"/>
+  <circle cx="400" cy="295" r="98" fill="#1B4D3E" stroke="#D4AF37" stroke-width="14"/>
+  <circle cx="400" cy="295" r="68" fill="none" stroke="#FDE047" stroke-width="5" stroke-dasharray="12 10"/>
+  <polygon points="400,238 416,277 458,277 424,302 436,342 400,318 364,342 376,302 342,277 384,277" fill="#D4AF37"/>
+</svg>

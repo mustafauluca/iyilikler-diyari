@@ -1,0 +1,2 @@
+Buraya harekeli harf seslerini yukleyebilirsiniz.
+Ses yuklenmezse sistem otomatik olarak Arapca kadin TTS ile okur.

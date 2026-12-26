@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#064E3B"/>
+      <stop offset="55%" stop-color="#15803D"/>
+      <stop offset="100%" stop-color="#E7D3B0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <ellipse cx="400" cy="520" rx="350" ry="70" fill="#38BDF8" opacity="0.35"/>
+  <!-- Oasis Palms -->
+  <rect x="92" y="290" width="16" height="190" fill="#78350F"/>
+  <ellipse cx="100" cy="285" rx="68" ry="26" fill="#22C55E"/>
+  <rect x="692" y="290" width="16" height="190" fill="#78350F"/>
+  <ellipse cx="700" cy="285" rx="68" ry="26" fill="#22C55E"/>
+  <!-- Large Elif-Ba Memory Cards -->
+  <g transform="translate(260,260) rotate(-6)">
+    <rect x="-78" y="-102" width="156" height="204" rx="22" fill="#FAF7F0" stroke="#D4AF37" stroke-width="8"/>
+    <text x="0" y="18" text-anchor="middle" font-size="96" font-weight="bold" fill="#1B4D3E">ا</text>
+    <text x="0" y="72" text-anchor="middle" font-size="24" font-weight="bold" fill="#B45309">ELİF</text>
+  </g>
+  <g transform="translate(540,260) rotate(6)">
+    <rect x="-78" y="-102" width="156" height="204" rx="22" fill="#FAF7F0" stroke="#D4AF37" stroke-width="8"/>
+    <text x="0" y="18" text-anchor="middle" font-size="96" font-weight="bold" fill="#1B4D3E">ب</text>
+    <text x="0" y="72" text-anchor="middle" font-size="24" font-weight="bold" fill="#B45309">BE</text>
+  </g>
+  <!-- Matching Star -->
+  <circle cx="400" cy="145" r="38" fill="#1B4D3E" stroke="#FDE047" stroke-width="5"/>
+  <text x="400" y="158" text-anchor="middle" font-size="38">✨</text>
+</svg>

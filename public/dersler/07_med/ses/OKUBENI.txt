@@ -1,0 +1,2 @@
+Buraya medli kelimelerin seslerini yukleyebilirsiniz (kale.mp3, yekulu.mp3 vb).
+Ses yuklenmezse sistem otomatik olarak Arapca kadin TTS ile okur.

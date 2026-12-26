@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="ocean" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0EA5E9"/>
+      <stop offset="50%" stop-color="#0369A1"/>
+      <stop offset="100%" stop-color="#082F49"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#ocean)"/>
+  <!-- Sunbeams underwater -->
+  <polygon points="180,0 320,0 440,600 240,600" fill="#E0F2FE" opacity="0.12"/>
+  <polygon points="480,0 640,0 740,600 540,600" fill="#E0F2FE" opacity="0.12"/>
+  <!-- Coral Reef Floor -->
+  <path d="M0 500 Q150 450 320 510 T640 490 T800 520 L800 600 L0 600 Z" fill="#0F766E"/>
+  <path d="M90 540 C80 470 120 450 125 510 C140 460 170 475 155 545 Z" fill="#FB7185"/>
+  <path d="M650 545 C640 465 680 445 690 510 C710 465 735 480 720 545 Z" fill="#F59E0B"/>
+  <!-- Friendly Whale Silhouette -->
+  <path d="M470 250 C470 155 685 155 710 260 C725 320 670 355 585 355 C520 355 470 315 470 250 Z" fill="#1E3A8A"/>
+  <path d="M700 265 L765 215 L745 275 L775 315 Z" fill="#1E3A8A"/>
+  <circle cx="520" cy="240" r="8" fill="#FFFFFF"/>
+  <!-- Glowing Little Golden Fish & Pearl Bubbles -->
+  <circle cx="245" cy="300" r="56" fill="#38BDF8" opacity="0.25" stroke="#BAE6FD" stroke-width="4"/>
+  <ellipse cx="245" cy="300" rx="34" ry="22" fill="#F59E0B"/>
+  <polygon points="210,300 182,282 182,318" fill="#FDE047"/>
+  <circle cx="262" cy="294" r="4" fill="#0F172A"/>
+  <!-- Glowing Pearls -->
+  <circle cx="380" cy="220" r="14" fill="#FFFBEB" stroke="#FDE047" stroke-width="4"/>
+  <circle cx="420" cy="370" r="12" fill="#FFFBEB" stroke="#FDE047" stroke-width="4"/>
+  <circle cx="315" cy="175" r="10" fill="#BAE6FD" opacity="0.7"/>
+  <circle cx="290" cy="205" r="7" fill="#BAE6FD" opacity="0.6"/>
+</svg>

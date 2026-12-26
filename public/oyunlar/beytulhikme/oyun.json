@@ -1,0 +1,9 @@
+{
+  "id": "beytulhikme",
+  "title": "Beytülhikme Muhafızı",
+  "desc": "Bağdat kütüphanesinde el yazması sayfaları topla.",
+  "icon": "📚",
+  "engine": "canvas-2d",
+  "ses_klasoru": "sesler/",
+  "model_klasoru": "modeller/"
+}

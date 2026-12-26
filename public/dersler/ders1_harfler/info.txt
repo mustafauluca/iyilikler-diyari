@@ -1,0 +1,21 @@
+DERS 1: HARFLER
+
+ÖZET
+28 harfi 4 aşamada öğren: 7 → 14 → 21 → 28
+
+AŞAMALAR
+- Aşama 1: ilk 7 harf  (3 test x 15 soru, geçme: %80)
+- Aşama 2: ilk 14 harf  (3 test x 15 soru, geçme: %80)
+- Aşama 3: ilk 21 harf  (3 test x 15 soru, geçme: %80)
+- Aşama 4: tüm harfler (28)  (3 test x 15 soru, geçme: %80)
+
+AÇIKLAMA
+Çocuk harfin sesini dinler, üç seçenek arasından doğru yazıyı seçer. Her aşamada yeni 7 harf eklenir, eski harflerle karışık sorulur. Üç testi geçen çocuk sonraki aşamaya geçer.
+
+DOSYALAR
+ders.json  : aşamalar, sorular, metinler (düzenlenebilir)
+ders.php   : bu dersin kendi PHP dosyası (veri + skor kaydı)
+skor.csv   : test sonuçları
+ses/       : harf/hece/anons sesleri (mp3). Dosya yoksa tarayıcı sesi (TTS) okur.
+efekt/     : doğru/yanlış/geçiş efektleri (ud, kanun, ney, ilahi). Aynı adla kendi kayıtlarınızı koyabilirsiniz.
+cover.svg  : ders kapak resmi (png/jpg yapmak için ders.json "kapak" alanını değiştirin)

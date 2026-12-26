@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0F2922"/>
+      <stop offset="60%" stop-color="#1B4D3E"/>
+      <stop offset="100%" stop-color="#E7D8B1"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#sky)"/>
+  <!-- Courtyard Stone Floor & Archways -->
+  <rect x="0" y="385" width="800" height="215" fill="#D6C5A1"/>
+  <path d="M60 385 L60 155 Q150 95 240 155 L240 385 Z" fill="#133A2E" stroke="#D4AF37" stroke-width="5"/>
+  <path d="M560 385 L560 155 Q650 95 740 155 L740 385 Z" fill="#133A2E" stroke="#D4AF37" stroke-width="5"/>
+  <!-- Glowing Elif-Ba Stone Pedestal Center -->
+  <rect x="315" y="170" width="170" height="215" rx="18" fill="#FAF3DF" stroke="#D4AF37" stroke-width="6"/>
+  <rect x="335" y="190" width="130" height="150" rx="12" fill="#1B4D3E"/>
+  <!-- Crisp Arabic Alif & Ba geometric strokes (pure vector shapes) -->
+  <rect x="422" y="215" width="14" height="92" rx="7" fill="#FEF08A"/>
+  <path d="M352 268 Q352 298 380 298 L402 298 Q412 298 412 278" stroke="#FDE047" stroke-width="11" fill="none" stroke-linecap="round"/>
+  <circle cx="382" cy="318" r="7" fill="#FDE047"/>
+  <!-- Cute Realistic Muezza Cat Sitting beside Pedestal -->
+  <g transform="translate(245,440)">
+    <ellipse cx="0" cy="48" rx="68" ry="20" fill="#0F172A" opacity="0.22"/>
+    <!-- Tail curled playfully -->
+    <path d="M-38,20 Q-95,12 -84,-38 Q-76,-58 -58,-48" stroke="#EA580C" stroke-width="18" fill="none" stroke-linecap="round"/>
+    <!-- Body -->
+    <ellipse cx="0" cy="12" rx="46" ry="42" fill="#F97316"/>
+    <ellipse cx="8" cy="20" rx="26" ry="28" fill="#FFF7ED"/>
+    <!-- Head & Ears -->
+    <polygon points="-34,-45 -44,-88 -10,-62" fill="#EA580C"/>
+    <polygon points="34,-45 44,-88 10,-62" fill="#EA580C"/>
+    <circle cx="0" cy="-40" r="38" fill="#FB923C"/>
+    <circle cx="-13" cy="-46" r="6" fill="#064E3B"/>
+    <circle cx="13" cy="-46" r="6" fill="#064E3B"/>
+    <circle cx="-11" cy="-48" r="2" fill="#FFFFFF"/>
+    <circle cx="15" cy="-48" r="2" fill="#FFFFFF"/>
+    <polygon points="-5,-35 5,-35 0,-29" fill="#FB7185"/>
+  </g>
+  <!-- Yarn Ball -->
+  <g transform="translate(555,475)">
+    <circle cx="0" cy="0" r="36" fill="#14B8A6" stroke="#CCFBF1" stroke-width="3"/>
+    <path d="M-24,-18 Q10,-5 26,16" stroke="#99F6E4" stroke-width="4" fill="none"/>
+    <path d="M-28,8 Q0,-22 24,-10" stroke="#99F6E4" stroke-width="4" fill="none"/>
+  </g>
+  <rect x="10" y="10" width="780" height="580" rx="24" fill="none" stroke="#D4AF37" stroke-width="6" opacity="0.75"/>
+</svg>

@@ -1,0 +1,9 @@
+{
+  "id": "kedi-sudoku",
+  "title": "Müezzâ Kedi Sudoku",
+  "desc": "Sevimli kedi Müezzâ eşliğinde klasik 9x9 Sudoku bulmacası çöz.",
+  "icon": "🐱",
+  "engine": "interactive-puzzle",
+  "ses_klasoru": "sesler/",
+  "model_klasoru": "modeller/"
+}

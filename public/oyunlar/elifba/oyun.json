@@ -1,0 +1,9 @@
+{
+  "id": "elifba",
+  "title": "Müezzâ ile Elif-Ba 3D",
+  "desc": "3D avluda Müezzâ eşliğinde Elif-Ba harflerini tanı ve dinle.",
+  "icon": "🐱",
+  "engine": "babylonjs-lowpoly-3d",
+  "ses_klasoru": "sesler/",
+  "model_klasoru": "modeller/"
+}

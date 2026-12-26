@@ -1,0 +1,28 @@
+{
+  "bayram_tatil_modu": false,
+  "hafta_ici_oyun_suresi_dk": 30,
+  "hafta_sonu_oyun_suresi_dk": 60,
+  "mola_suresi_dk": 10,
+  "gecme_orani": 0.8,
+  "tema_modu": "acik",
+  "oyun_sesleri": {},
+  "duyuru": {
+    "aktif": true,
+    "baslik": "📢 Önemli Duyuru: Harf Sınavı",
+    "metin": "Sevgili öğrencilerimiz, Çarşamba günü saat 14:00'te 1. Ders Harfler sınavı yapılacaktır. Hepinize başarılar dileriz!",
+    "tarih": "10.03.2026",
+    "oncelik": "onemli"
+  },
+  "metinler": {
+    "basla": { "dosya": "basla.mp3", "metin": "Merhaba {ad}! Hadi birlikte öğrenelim!" },
+    "ovgu": [
+      { "dosya": "ovgu1.mp3", "metin": "Harikasın!" },
+      { "dosya": "ovgu2.mp3", "metin": "Bravo, aferin sana!" },
+      { "dosya": "ovgu3.mp3", "metin": "Süpersin, devam et!" }
+    ],
+    "yanlis": { "dosya": "yanlis.mp3", "metin": "Hay aksi! Hadi bunu birlikte öğrenelim." },
+    "devam": { "dosya": "devam.mp3", "metin": "Şimdi yeni bir soru! Dinle bakalım!" },
+    "bitis": { "dosya": "bitis.mp3", "metin": "Test bitti! {skor} doğru cevabın var." },
+    "soru": { "metin": "Dinle bakalım!" }
+  }
+}

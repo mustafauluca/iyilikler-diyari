@@ -1,0 +1,9 @@
+{
+  "id": "blok-mozaik",
+  "title": "Yıldız Blok Bulmaca",
+  "desc": "Çini blokları 10x10 panoya yerleştirerek satır ve sütunları temizle.",
+  "icon": "🧩",
+  "engine": "interactive-puzzle",
+  "ses_klasoru": "sesler/",
+  "model_klasoru": "modeller/"
+}
