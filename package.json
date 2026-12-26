@@ -10,6 +10,7 @@
     "build:android-assets": "python3 scripts/sync_android_clone.py",
     "build:desktop-assets": "python3 scripts/sync_desktop_app.py",
     "build:github-zip": "python3 scripts/create_github_package.py",
+    "build:github-batches": "python3 scripts/create_github_package.py && python3 scripts/split_github_batches.py",
     "preview": "vite preview",
     "clean": "rm -rf dist server.js",
     "lint": "tsc --noEmit"
